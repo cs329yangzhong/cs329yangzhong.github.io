@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="260" viewBox="0 0 400 260">
+  <rect width="400" height="260" rx="24" fill="#f1f5ea" />
+  <rect x="18" y="18" width="364" height="224" rx="18" fill="#fbfff7" stroke="#b7c7a0" stroke-width="2" />
+  <path d="M44 192 C96 120, 156 210, 214 142 S320 112, 356 70" fill="none" stroke="#7d9f53" stroke-width="7" stroke-linecap="round" />
+  <circle cx="96" cy="134" r="10" fill="#d1dfbf" />
+  <circle cx="216" cy="142" r="10" fill="#d1dfbf" />
+  <text x="38" y="84" font-family="Georgia, serif" font-size="31" fill="#4f6a2b">ACL 2025</text>
+  <text x="38" y="132" font-family="Arial, sans-serif" font-size="20" fill="#243025">ReflectASP</text>
+  <text x="38" y="160" font-family="Arial, sans-serif" font-size="20" fill="#243025">Educational</text>
+  <text x="38" y="188" font-family="Arial, sans-serif" font-size="20" fill="#243025">Summarization</text>
+</svg>

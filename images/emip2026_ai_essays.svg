@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="260" viewBox="0 0 400 260">
+  <rect width="400" height="260" rx="24" fill="#f4efe8" />
+  <rect x="18" y="18" width="364" height="224" rx="18" fill="#fffaf5" stroke="#d9c9b2" stroke-width="2" />
+  <circle cx="316" cy="80" r="34" fill="#dbe8f5" />
+  <circle cx="290" cy="108" r="16" fill="#a9c4df" />
+  <text x="38" y="84" font-family="Georgia, serif" font-size="31" fill="#7a4a2a">EMIP 2026</text>
+  <text x="38" y="132" font-family="Arial, sans-serif" font-size="20" fill="#223344">AI-Generated</text>
+  <text x="38" y="160" font-family="Arial, sans-serif" font-size="20" fill="#223344">Essays</text>
+  <text x="38" y="204" font-family="Arial, sans-serif" font-size="15" fill="#5f6f82">Automated scoring and</text>
+  <text x="38" y="225" font-family="Arial, sans-serif" font-size="15" fill="#5f6f82">academic integrity</text>
+</svg>

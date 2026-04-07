@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="260" viewBox="0 0 400 260">
+  <rect width="400" height="260" rx="24" fill="#f6efe6" />
+  <rect x="18" y="18" width="364" height="224" rx="18" fill="#fffaf2" stroke="#d7c1a2" stroke-width="2" />
+  <rect x="264" y="72" width="22" height="96" rx="8" fill="#b4754e" />
+  <rect x="295" y="52" width="22" height="116" rx="8" fill="#d49a63" />
+  <rect x="326" y="94" width="22" height="74" rx="8" fill="#8f5a3c" />
+  <text x="38" y="84" font-family="Georgia, serif" font-size="31" fill="#8f5a3c">JSC 2025</text>
+  <text x="38" y="132" font-family="Arial, sans-serif" font-size="20" fill="#3d352e">Higher Education</text>
+  <text x="38" y="160" font-family="Arial, sans-serif" font-size="20" fill="#3d352e">Values in Faculty</text>
+  <text x="38" y="188" font-family="Arial, sans-serif" font-size="20" fill="#3d352e">Job Postings</text>
+</svg>

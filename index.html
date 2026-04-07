@@ -97,7 +97,7 @@
                   <p style="text-align:center">
                     <name>Yang Zhong 鐘陽</name>
                   </p>
-                  <p>I am a fourth year PhD student in the <a href="https://cs.pitt.edu">computer science department</a>
+                  <p>I am a fifth year PhD candidate in the <a href="https://cs.pitt.edu">computer science department</a>
                     at <a href="https://www.pitt.edu">University of Pittsburgh</a>, adviced by Prof. <a
                       href="https://people.cs.pitt.edu/~litman/">Diane Litman</a>. where I work on natural language
                     processing and machine learning.
@@ -189,40 +189,85 @@
               style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
 
               <tbody>
-                <!-- NAACL 2025 paper -->
+                <!-- EMIP 2026 paper -->
                 <tr>
-
                   <td style="padding:20px;width:25%;vertical-align:middle">
-                    <img src="images/naacl2025.jpg" alt="PontTuset" width="200" style="border-style: none">
+                    <img src="images/emip2026_ai_essays.svg" alt="AI-generated essays" width="200"
+                      style="border-style: none">
                   </td>
                   <td width="100%" valign="middle">
-                    <a href="https://aclanthology.org/2025.naacl-long.103/">
-                      <papertitle> Discourse-Driven Evaluation: Unveiling Factual Inconsistency in Long Document
-                        Summarization
-                      </papertitle>
+                    <a href="https://onlinelibrary.wiley.com/doi/abs/10.1111/emip.70013">
+                      <papertitle>AI-Generated Essays: Characteristics and Implications on Automated Scoring and
+                        Academic Integrity</papertitle>
+                    </a>
+                    <br>
+                    <b>Yang Zhong</b>, Jiangang Hao, Michael Fauss, Chen Li, Yuan Wang
+                    <br>
+                    <em>Educational Measurement: Issues and Practice</em>, 2026
+                    <br>
+                    <button class="bibButton" id="bibButton2026aiessay">
+                      <bf>Show BibTeX</bf>
+                    </button>
+                    <script>
+                      document.addEventListener("DOMContentLoaded", function () {
+                        var bibButton = document.getElementById("bibButton2026aiessay");
+                        var bibliography = document.getElementById("bibliography2026aiessay");
+
+                        bibButton.addEventListener("click", function () {
+                          if (bibliography.style.display === "none") {
+                            bibliography.style.display = "block";
+                            bibButton.innerHTML = "<bf>Hide BibTeX</bf>";
+                          } else {
+                            bibliography.style.display = "none";
+                            bibButton.innerHTML = "<bf>Show BibTeX</bf>";
+                          }
+                        });
+                      });
+                    </script>
+                    <div id="bibliography2026aiessay" style="display: none;">
+                      <div class="bib-entry">
+                        <p class="bib-title">@article{zhong-etal-2026-ai-generated,</p>
+                        <p class="bib-info">title = "AI-Generated Essays: Characteristics and Implications on Automated
+                          Scoring and Academic Integrity",</p>
+                        <p class="bib-info">author = "Zhong, Yang and Hao, Jiangang and Fauss, Michael and Li, Chen and
+                          Wang, Yuan",</p>
+                        <p class="bib-info">journal = "Educational Measurement: Issues and Practice",</p>
+                        <p class="bib-info">volume = "45",</p>
+                        <p class="bib-info">number = "1",</p>
+                        <p class="bib-info">month = mar, year = "2026",</p>
+                        <p class="bib-info">pages = "e70013",</p>
+                        <p class="bib-info">url = "<a
+                            href="https://onlinelibrary.wiley.com/doi/abs/10.1111/emip.70013">https://onlinelibrary.wiley.com/doi/abs/10.1111/emip.70013</a>",
+                        </p>
+                        <p class="bib-info">doi = "10.1111/emip.70013",</p>
+                        <p class="bib-info">}</p>
+                      </div>
+                    </div>
+                  </td>
+                </tr>
+                <!-- ACL 2025 paper -->
+                <tr>
+                  <td style="padding:20px;width:25%;vertical-align:middle">
+                    <img src="images/acl2025_reflectasp.svg" alt="ReflectASP" width="200" style="border-style: none">
+                  </td>
+                  <td width="100%" valign="middle">
+                    <a href="https://aclanthology.org/2025.acl-long.95/">
+                      <papertitle>From Information to Insight: Leveraging LLMs for Open Aspect-Based Educational
+                        Summarization</papertitle>
                     </a>
                     <br>
                     <b>Yang Zhong</b>, <a href="https://people.cs.pitt.edu/~litman/">Diane Litman</a>
                     <br>
-
-                    <em>NAACL</em> (oral), 2025
+                    <em>ACL</em>, 2025
                     <br>
-
-                    <!-- <a href="data/PontTusetTPAMI2017.bib">BibTeX</a> / -->
-                    <a href="https://github.com/cs329yangzhong/
-                    discourse-driven-summary-factuality-evaluation">
-                      code</a> /
-                    <a href="">
-                      slides</a> /
-                    <a href="data/slides/NAACL_slide_final.pdf">
-                      video</a> /
-                    <button class="bibButton" , id="bibButton04282025">
+                    <a href="https://github.com/cs329yangzhong/ReflectASP">code</a> /
+                    <button class="bibButton" id="bibButton2025reflectasp">
                       <bf>Show BibTeX</bf>
                     </button>
                     <script>
                       document.addEventListener("DOMContentLoaded", function () {
-                        var bibButton = document.getElementById("bibButton01282025");
-                        var bibliography = document.getElementById("bibButton01282025");
+                        var bibButton = document.getElementById("bibButton2025reflectasp");
+                        var bibliography = document.getElementById("bibliography2025reflectasp");
 
                         bibButton.addEventListener("click", function () {
                           if (bibliography.style.display === "none") {
@@ -235,58 +280,230 @@
                         });
                       });
                     </script>
-
-                    <div id="bibButton04282025" style="display: none;">
-
-                      <!-- <div class="bib-entry">
-                        <p class="bib-title">@InProceedings{Zhong_2024_CVPR,</p>
-                        <p class="bib-info">author = "Zhong, Yang and Baghel, Bhiman Kumar",</p>
-                        <p class="bib-info">title = "Multimodal Understanding of Memes with Fair Explanations",</p>
-                        <p class="bib-info">booktitle = "Proceedings of the IEEE/CVF Conference on Computer Vision and
-                          Pattern Recognition (CVPR) Workshops",</p>
-                        <p class="bib-info">month = {June},</p>
-                        <p class="bib-info">year = {2024},</p>
-                        <p class="bib-info">pages = "2007-2017",</p>
-                      </div> -->
-
+                    <div id="bibliography2025reflectasp" style="display: none;">
+                      <div class="bib-entry">
+                        <p class="bib-title">@inproceedings{zhong-litman-2025-information,</p>
+                        <p class="bib-info">title = "From Information to Insight: Leveraging {LLM}s for Open
+                          Aspect-Based Educational Summarization",</p>
+                        <p class="bib-info">author = "Zhong, Yang and Litman, Diane",</p>
+                        <p class="bib-info">editor = "Che, Wanxiang and Nabende, Joyce and Shutova, Ekaterina and
+                          Pilehvar, Mohammad Taher",</p>
+                        <p class="bib-info">booktitle = "Proceedings of the 63rd Annual Meeting of the Association for
+                          Computational Linguistics (Volume 1: Long Papers)",</p>
+                        <p class="bib-info">month = jul, year = "2025",</p>
+                        <p class="bib-info">address = "Vienna, Austria",</p>
+                        <p class="bib-info">publisher = "Association for Computational Linguistics",</p>
+                        <p class="bib-info">url = "<a
+                            href="https://aclanthology.org/2025.acl-long.95/">https://aclanthology.org/2025.acl-long.95/</a>",
+                        </p>
+                        <p class="bib-info">doi = "10.18653/v1/2025.acl-long.95",</p>
+                        <p class="bib-info">pages = "1914--1947",</p>
+                        <p class="bib-info">}</p>
+                      </div>
                     </div>
+                  </td>
+                </tr>
+                <!-- Findings ACL 2025 paper -->
+                <tr>
+                  <td style="padding:20px;width:25%;vertical-align:middle">
+                    <img src="images/findings_acl2025_factuality.svg" alt="Factual consistency evaluation" width="200"
+                      style="border-style: none">
+                  </td>
+                  <td width="100%" valign="middle">
+                    <a href="https://aclanthology.org/2025.findings-acl.648/">
+                      <papertitle>A Tale of Evaluating Factual Consistency: Case Study on Long Document Summarization
+                        Evaluation</papertitle>
+                    </a>
+                    <br>
+                    <b>Yang Zhong</b>, <a href="https://people.cs.pitt.edu/~litman/">Diane Litman</a>
+                    <br>
+                    <em>Findings of ACL</em>, 2025
+                    <br>
+                    <button class="bibButton" id="bibButton2025factualitycase">
+                      <bf>Show BibTeX</bf>
+                    </button>
+                    <script>
+                      document.addEventListener("DOMContentLoaded", function () {
+                        var bibButton = document.getElementById("bibButton2025factualitycase");
+                        var bibliography = document.getElementById("bibliography2025factualitycase");
 
+                        bibButton.addEventListener("click", function () {
+                          if (bibliography.style.display === "none") {
+                            bibliography.style.display = "block";
+                            bibButton.innerHTML = "<bf>Hide BibTeX</bf>";
+                          } else {
+                            bibliography.style.display = "none";
+                            bibButton.innerHTML = "<bf>Show BibTeX</bf>";
+                          }
+                        });
+                      });
+                    </script>
+                    <div id="bibliography2025factualitycase" style="display: none;">
+                      <div class="bib-entry">
+                        <p class="bib-title">@inproceedings{zhong-litman-2025-tale,</p>
+                        <p class="bib-info">title = "A Tale of Evaluating Factual Consistency: Case Study on Long
+                          Document Summarization Evaluation",</p>
+                        <p class="bib-info">author = "Zhong, Yang and Litman, Diane",</p>
+                        <p class="bib-info">editor = "Che, Wanxiang and Nabende, Joyce and Shutova, Ekaterina and
+                          Pilehvar, Mohammad Taher",</p>
+                        <p class="bib-info">booktitle = "Findings of the Association for Computational Linguistics: ACL
+                          2025",</p>
+                        <p class="bib-info">month = jul, year = "2025",</p>
+                        <p class="bib-info">address = "Vienna, Austria",</p>
+                        <p class="bib-info">publisher = "Association for Computational Linguistics",</p>
+                        <p class="bib-info">url = "<a
+                            href="https://aclanthology.org/2025.findings-acl.648/">https://aclanthology.org/2025.findings-acl.648/</a>",
+                        </p>
+                        <p class="bib-info">doi = "10.18653/v1/2025.findings-acl.648",</p>
+                        <p class="bib-info">pages = "12511--12532",</p>
+                        <p class="bib-info">}</p>
+                      </div>
+                    </div>
+                  </td>
+                </tr>
+                <!-- Journal of School Choice 2025 paper -->
+                <tr>
+                  <td style="padding:20px;width:25%;vertical-align:middle">
+                    <img src="images/jsc2025_values.svg" alt="Higher education value dimensions" width="200"
+                      style="border-style: none">
+                  </td>
+                  <td width="100%" valign="middle">
+                    <a href="https://www.tandfonline.com/doi/abs/10.1080/15582159.2025.2510599">
+                      <papertitle>Changing Value Dimensions in Higher Education? Evidence from Faculty Job Postings in
+                        Education, Business, and the Social Sciences</papertitle>
+                    </a>
+                    <br>
+                    Sean Kelly, <b>Yang Zhong</b>, Gizem Guner, Cagla Celik, <a
+                      href="https://people.cs.pitt.edu/~litman/">Diane Litman</a>
+                    <br>
+                    <em>Journal of School Choice</em>, 2025
+                    <br>
+                    <button class="bibButton" id="bibButton2025jscvalues">
+                      <bf>Show BibTeX</bf>
+                    </button>
+                    <script>
+                      document.addEventListener("DOMContentLoaded", function () {
+                        var bibButton = document.getElementById("bibButton2025jscvalues");
+                        var bibliography = document.getElementById("bibliography2025jscvalues");
+
+                        bibButton.addEventListener("click", function () {
+                          if (bibliography.style.display === "none") {
+                            bibliography.style.display = "block";
+                            bibButton.innerHTML = "<bf>Hide BibTeX</bf>";
+                          } else {
+                            bibliography.style.display = "none";
+                            bibButton.innerHTML = "<bf>Show BibTeX</bf>";
+                          }
+                        });
+                      });
+                    </script>
+                    <div id="bibliography2025jscvalues" style="display: none;">
+                      <div class="bib-entry">
+                        <p class="bib-title">@article{kelly-etal-2025-changing,</p>
+                        <p class="bib-info">title = "Changing Value Dimensions in Higher Education? Evidence from
+                          Faculty Job Postings in Education, Business, and the Social Sciences",</p>
+                        <p class="bib-info">author = "Kelly, Sean and Zhong, Yang and Guner, Gizem and Celik, Cagla and
+                          Litman, Diane",</p>
+                        <p class="bib-info">journal = "Journal of School Choice",</p>
+                        <p class="bib-info">volume = "19",</p>
+                        <p class="bib-info">number = "4",</p>
+                        <p class="bib-info">month = jun, year = "2025",</p>
+                        <p class="bib-info">pages = "667--685",</p>
+                        <p class="bib-info">url = "<a
+                            href="https://www.tandfonline.com/doi/abs/10.1080/15582159.2025.2510599">https://www.tandfonline.com/doi/abs/10.1080/15582159.2025.2510599</a>",
+                        </p>
+                        <p class="bib-info">doi = "10.1080/15582159.2025.2510599",</p>
+                        <p class="bib-info">}</p>
+                      </div>
+                    </div>
+                  </td>
+                </tr>
+                <!-- NAACL 2025 paper -->
+                <tr>
+                  <td style="padding:20px;width:25%;vertical-align:middle">
+                    <img src="images/naacl2025.jpg" alt="NAACL 2025 discourse-driven evaluation" width="200"
+                      style="border-style: none">
+                  </td>
+                  <td width="100%" valign="middle">
+                    <a href="https://aclanthology.org/2025.naacl-long.103/">
+                      <papertitle>Discourse-Driven Evaluation: Unveiling Factual Inconsistency in Long Document
+                        Summarization</papertitle>
+                    </a>
+                    <br>
+                    <b>Yang Zhong</b>, <a href="https://people.cs.pitt.edu/~litman/">Diane Litman</a>
+                    <br>
+                    <em>NAACL</em> (oral), 2025
+                    <br>
+                    <a href="https://github.com/cs329yangzhong/discourse-driven-summary-factuality-evaluation">code</a>
+                    /
+                    <a href="data/slides/NAACL_slide_final.pdf">slides</a> /
+                    <button class="bibButton" id="bibButton2025naaclfactuality">
+                      <bf>Show BibTeX</bf>
+                    </button>
+                    <script>
+                      document.addEventListener("DOMContentLoaded", function () {
+                        var bibButton = document.getElementById("bibButton2025naaclfactuality");
+                        var bibliography = document.getElementById("bibliography2025naaclfactuality");
+
+                        bibButton.addEventListener("click", function () {
+                          if (bibliography.style.display === "none") {
+                            bibliography.style.display = "block";
+                            bibButton.innerHTML = "<bf>Hide BibTeX</bf>";
+                          } else {
+                            bibliography.style.display = "none";
+                            bibButton.innerHTML = "<bf>Show BibTeX</bf>";
+                          }
+                        });
+                      });
+                    </script>
+                    <div id="bibliography2025naaclfactuality" style="display: none;">
+                      <div class="bib-entry">
+                        <p class="bib-title">@inproceedings{zhong-litman-2025-discourse,</p>
+                        <p class="bib-info">title = "Discourse-Driven Evaluation: Unveiling Factual Inconsistency in
+                          Long Document Summarization",</p>
+                        <p class="bib-info">author = "Zhong, Yang and Litman, Diane",</p>
+                        <p class="bib-info">editor = "Chiruzzo, Luis and Ritter, Alan and Wang, Lu",</p>
+                        <p class="bib-info">booktitle = "Proceedings of the 2025 Conference of the Nations of the
+                          Americas Chapter of the Association for Computational Linguistics: Human Language Technologies
+                          (Volume 1: Long Papers)",</p>
+                        <p class="bib-info">month = apr, year = "2025",</p>
+                        <p class="bib-info">address = "Albuquerque, New Mexico",</p>
+                        <p class="bib-info">publisher = "Association for Computational Linguistics",</p>
+                        <p class="bib-info">url = "<a
+                            href="https://aclanthology.org/2025.naacl-long.103/">https://aclanthology.org/2025.naacl-long.103/</a>",
+                        </p>
+                        <p class="bib-info">doi = "10.18653/v1/2025.naacl-long.103",</p>
+                        <p class="bib-info">pages = "2050--2073",</p>
+                        <p class="bib-info">}</p>
+                      </div>
+                    </div>
                   </td>
                 </tr>
                 <!-- NAACL 2025 paper2 -->
                 <tr>
-
                   <td style="padding:20px;width:25%;vertical-align:middle">
-                    <img src="images/2025sign.jpg" alt="PontTuset" width="200" style="border-style: none">
+                    <img src="images/2025sign.jpg" alt="NAACL 2025 signed language alignment" width="200"
+                      style="border-style: none">
                   </td>
                   <td width="100%" valign="middle">
                     <a href="https://aclanthology.org/2025.naacl-long.202/">
-                      <papertitle> How to Align Multiple Signed Language Corpora
-                        for Better Sign-to-Sign Translations?
-                      </papertitle>
+                      <papertitle>How to Align Multiple Signed Language Corpora for Better Sign-to-Sign
+                        Translations?</papertitle>
                     </a>
                     <br>
-                    <a href="https://merterm.github.io/">Mert Inan</a>, <b>Yang Zhong</b>, <a
+                    <a href="https://merterm.github.io/">Mert Inan</a>, <b>Yang Zhong</b>, Vidya Ganesh, <a
                       href="https://www.malihealikhani.com/">Malihe Alikhani</a>
                     <br>
-
                     <em>NAACL</em>, 2025
                     <br>
-
-                    <!-- <a href="data/PontTusetTPAMI2017.bib">BibTeX</a> / -->
-                    <a href="https://github.com/Merterm/sign2sign">
-                      code</a> /
-                    <a href="">
-                      slides</a> /
-                    <a href="">
-                      video</a> /
-                    <button class="bibButton" , id="bibButton01292025">
+                    <a href="https://github.com/Merterm/sign2sign">code</a> /
+                    <button class="bibButton" id="bibButton2025naaclsign">
                       <bf>Show BibTeX</bf>
                     </button>
                     <script>
                       document.addEventListener("DOMContentLoaded", function () {
-                        var bibButton = document.getElementById("bibButton01292025");
-                        var bibliography = document.getElementById("bibButton01292025");
+                        var bibButton = document.getElementById("bibButton2025naaclsign");
+                        var bibliography = document.getElementById("bibliography2025naaclsign");
 
                         bibButton.addEventListener("click", function () {
                           if (bibliography.style.display === "none") {
@@ -299,22 +516,28 @@
                         });
                       });
                     </script>
-
-                    <div id="bibButton01292025" style="display: none;">
-
-                      <!-- <div class="bib-entry">
-                        <p class="bib-title">@InProceedings{Zhong_2024_CVPR,</p>
-                        <p class="bib-info">author = "Zhong, Yang and Baghel, Bhiman Kumar",</p>
-                        <p class="bib-info">title = "Multimodal Understanding of Memes with Fair Explanations",</p>
-                        <p class="bib-info">booktitle = "Proceedings of the IEEE/CVF Conference on Computer Vision and
-                          Pattern Recognition (CVPR) Workshops",</p>
-                        <p class="bib-info">month = {June},</p>
-                        <p class="bib-info">year = {2024},</p>
-                        <p class="bib-info">pages = "2007-2017",</p>
-                      </div> -->
-
+                    <div id="bibliography2025naaclsign" style="display: none;">
+                      <div class="bib-entry">
+                        <p class="bib-title">@inproceedings{inan-etal-2025-align,</p>
+                        <p class="bib-info">title = "How to Align Multiple Signed Language Corpora for Better
+                          Sign-to-Sign Translations?",</p>
+                        <p class="bib-info">author = "Inan, Mert and Zhong, Yang and Ganesh, Vidya and Alikhani,
+                          Malihe",</p>
+                        <p class="bib-info">editor = "Chiruzzo, Luis and Ritter, Alan and Wang, Lu",</p>
+                        <p class="bib-info">booktitle = "Proceedings of the 2025 Conference of the Nations of the
+                          Americas Chapter of the Association for Computational Linguistics: Human Language Technologies
+                          (Volume 1: Long Papers)",</p>
+                        <p class="bib-info">month = apr, year = "2025",</p>
+                        <p class="bib-info">address = "Albuquerque, New Mexico",</p>
+                        <p class="bib-info">publisher = "Association for Computational Linguistics",</p>
+                        <p class="bib-info">url = "<a
+                            href="https://aclanthology.org/2025.naacl-long.202/">https://aclanthology.org/2025.naacl-long.202/</a>",
+                        </p>
+                        <p class="bib-info">doi = "10.18653/v1/2025.naacl-long.202",</p>
+                        <p class="bib-info">pages = "4003--4016",</p>
+                        <p class="bib-info">}</p>
+                      </div>
                     </div>
-
                   </td>
                 </tr>
 
