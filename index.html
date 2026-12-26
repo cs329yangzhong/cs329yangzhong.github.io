@@ -1,1522 +1,749 @@
-<!DOCTYPE HTML>
+<!doctype html>
 <html lang="en">
-
 <head>
-  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-
-  <title>Yang Zhong</title>
-
-  <meta name="author" content="yang zhong 鐘陽">
+  <meta charset="utf-8">
+  <title>Yang Zhong | Natural Language Processing</title>
+  <meta name="author" content="Yang Zhong 鐘陽">
+  <meta name="description" content="Yang Zhong's research and publications on natural language processing, summarization, and factual consistency.">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-
-  <link rel="stylesheet" type="text/css" href="stylesheet.css">
-  <link rel="icon"
-    href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌐</text></svg>">
+  <link rel="stylesheet" href="stylesheet.css">
 </head>
+<body id="Home">
+  <header>
+    <h1>Yang Zhong <span lang="zh-Hant">鐘陽</span></h1>
+    <nav aria-label="Sections">
+      <a href="#Updates">Updates</a>
+      <a href="#Publications">Publications</a>
+      <a href="#Service">Service</a>
+      <a href="#Contact">Contact</a>
+    </nav>
+  </header>
 
-<body>
-  <div class="navbar">
-    <div class="nav">
-      <a class="brandmark" href="#Home">YZ</a>
+  <main>
+    <section class="profile" aria-label="About Yang Zhong">
+      <a class="portrait" href="images/yang-zhong.png">
+        <img src="images/yang-zhong.png" alt="Yang Zhong" width="800" height="800">
+      </a>
+      <p>I will join <a href="https://www.microsoft.com/">Microsoft</a> in January 2027. In December 2026,
+        I received my PhD in <a href="https://cs.pitt.edu">Computer Science</a> from the
+        <a href="https://www.pitt.edu">University of Pittsburgh</a>, where my advisor was
+        Prof. <a href="https://people.cs.pitt.edu/~litman/">Diane Litman</a>.</p>
+      <p>I study how ideas are organized and connected across a document, and how we can use that discourse
+        structure to evaluate generated text. A summary, for example, can report two events accurately yet
+        wrongly imply that one caused the other. More recently, I’ve become interested in how linguistic
+        theory can guide language generation and how models convey meaning across modalities.</p>
+      <p>I earned my M.S. at <a href="http://www.osu.edu/">The Ohio State University</a> and my B.S. at
+        <a href="http://www.utexas.edu/">UT Austin</a>, where I worked with Prof.
+        <a href="https://jessyli.com/">Junyi Jessy Li</a>.</p>
+      <nav class="profiles" aria-label="Profile links">
+        <a href="mailto:yaz118@pitt.edu">Email</a>
+        <a href="data/yang_cv.pdf">CV</a>
+        <a href="https://scholar.google.com/citations?user=p6xPukQAAAAJ&amp;hl=en">Google Scholar</a>
+        <a href="https://github.com/cs329yangzhong">GitHub</a>
+        <a href="https://www.linkedin.com/in/yang-zhong-412098154">LinkedIn</a>
+        <a href="https://twitter.com/yangzho83386958">X</a>
+      </nav>
+    </section>
+
+    <section id="Updates">
+      <h2>Updates</h2>
       <ul>
-        <li><a href="#Home">Home</a></li>
-        <li><a href="#Publications">Publications</a></li>
-        <li><a href="#Service">Service</a></li>
-        <li><a href="#Miscs">Miscs</a></li>
-        <li><a href="#Contact">Contact</a></li>
+        <li><time datetime="2026-12">Dec 2026</time><span>I defended my dissertation and graduated with a PhD in Computer Science from Pitt.</span></li>
+        <li><time datetime="2026-11">Nov 2026</time><span>Our paper <a href="https://aclanthology.org/2026.findings-aacl.141/">DeScribe</a> appeared in Findings of IJCNLP-AACL 2026.</span></li>
+        <li><time datetime="2026-08">Aug 2026</time><span>I received the <a href="https://www.gradstudies.pitt.edu/funding/provosts-dissertation-year-fellowship">Provost’s Dissertation Completion Fellowship</a>.</span></li>
       </ul>
-    </div>
-  </div>
-
-  <main class="site-shell">
-    <section id="Home" class="hero-panel">
-      <div class="hero-copy">
-        <name>Yang Zhong 鐘陽</name>
-        <p class="hero-summary">I am a final-year PhD candidate in the <a href="https://cs.pitt.edu">Computer Science
-            department</a> at <a href="https://www.pitt.edu">the University of Pittsburgh</a>, advised by Prof. <a
-            href="https://people.cs.pitt.edu/~litman/"><b>Diane Litman</b></a>. My work focuses on natural language
-          processing, machine learning, and evaluation for text generation.</p>
-        <p class="hero-summary">I received my B.S. from <a class="school-link" href="http://www.utexas.edu/"><img
-              class="school-icon" src="images/ut_icon.png" alt="">UT Austin</a>, where I worked
-          with Prof. <a href="https://jessyli.com/">Junyi Jessy Li</a>, and my M.S. from <a class="school-link"
-            href="http://www.osu.edu/"><img class="school-icon school-icon-osu" src="images/osu_icon.png" alt="">The
-            Ohio State University</a>.</p>
-        <div class="social-row">
-          <a class="social-link" href="mailto:yaz118@pitt.edu"><span class="social-label">Email</span></a>
-          <a class="social-link" href="data/yang_cv.pdf"><span class="social-icon social-icon-cv" aria-hidden="true"></span><span class="social-label">CV</span></a>
-          <a class="social-link" href="https://scholar.google.com/citations?user=p6xPukQAAAAJ&hl=en"><img class="social-icon" src="https://cdn.simpleicons.org/googlescholar/2F5D8C" alt=""><span class="social-label">Scholar</span></a>
-          <a class="social-link" href="https://twitter.com/yangzho83386958"><img class="social-icon" src="https://cdn.simpleicons.org/x/2F5D8C" alt=""><span class="social-label">X</span></a>
-          <a class="social-link" href="https://github.com/cs329yangzhong"><img class="social-icon" src="https://cdn.simpleicons.org/github/2F5D8C" alt=""><span class="social-label">GitHub</span></a>
-          <a class="social-link" href="https://www.linkedin.com/in/yang-zhong-412098154"><img class="social-icon" src="https://cdn.simpleicons.org/linkedin/2F5D8C" alt=""><span class="social-label">LinkedIn</span></a>
-        </div>
-        <div class="focus-grid">
-          <div class="focus-card">
-            <p class="focus-label">Research themes</p>
-            <h3>Summarization and evaluation</h3>
-            <p>Long-document summarization, factual consistency, and educational reflection synthesis.</p>
-          </div>
-          <div class="focus-card">
-            <p class="focus-label">Application areas</p>
-            <h3>Education, law, and signed language</h3>
-            <p>Grounding NLP methods in real domains where structure, access, and trust all matter.</p>
-          </div>
-          <div class="focus-card">
-            <p class="focus-label">Current work</p>
-            <h3>LLM-centered analysis</h3>
-            <p>Studying how large language models can support open-ended educational summarization and evaluation.</p>
-          </div>
-        </div>
-      </div>
-      <div class="hero-media">
-        <div class="portrait-frame">
-          <a href="images/me.jpg">
-            <img src="images/me.jpg" alt="Yang Zhong profile photo" class="hero-portrait">
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <div class="section">
-      <section class="section-card compact-section">
-        <div class="section-header">
-          <heading>Updates</heading>
-        </div>
-        <ul class="news-list">
-          <li><b>Aug 2026</b>: I received the <a
-              href="https://www.gradstudies.pitt.edu/funding/provosts-dissertation-year-fellowship"><b>Provost’s
-                Dissertation Completion Fellowship</b></a>, in recognition of my research achievements.</li>
-          <li><b>May 2026</b>: I started my summer internship at Microsoft AI in Redmond.</li>
-          <li><b>Aug 2025</b>: I received the CS50 fellowship, awarded to two PhD students across the CS
-            department.</li>
-          <li><b>Jun 2025</b>: I started my applied scientist internship at AWS in Seattle.</li>
-          <li><b>May 2025</b>: Two papers were accepted to ACL 2025 Main and Findings.</li>
-          <!-- <li><b>Jan 2025</b>: Two papers were accepted to NAACL 2025 main conference.</li>
-          <li><b>Apr 2024</b>: I passed my Oral PhD Comprehensive Exam with committee members <a
-              href="https://people.cs.pitt.edu/~litman/">Diane Litman</a>, <a
-              href="https://people.cs.pitt.edu/~xianglli/">Xiang Lorraine Li</a>, and <a
-              href="https://sites.pitt.edu/~xiaowei/">Xiaowei Jia</a>.</li> -->
+      <details>
+        <summary>Earlier updates</summary>
+        <ul>
+          <li><time datetime="2026-05">May 2026</time><span>I started my summer internship at Microsoft AI in Redmond.</span></li>
+          <li><time datetime="2025-08">Aug 2025</time><span>I received the CS50 fellowship, awarded to two PhD students across the CS department.</span></li>
+          <li><time datetime="2025-06">Jun 2025</time><span>I started my applied scientist internship at AWS in Seattle.</span></li>
+          <li><time datetime="2025-05">May 2025</time><span>Two papers were accepted to ACL 2025 Main and Findings.</span></li>
+          <li><time datetime="2025-01">Jan 2025</time><span>Two papers were accepted to the NAACL 2025 main conference.</span></li>
+          <li><time datetime="2024-04">Apr 2024</time><span>I passed my oral PhD comprehensive exam with committee members
+            <a href="https://people.cs.pitt.edu/~litman/">Diane Litman</a>,
+            <a href="https://people.cs.pitt.edu/~xianglli/">Xiang Lorraine Li</a>, and
+            <a href="https://sites.pitt.edu/~xiaowei/">Xiaowei Jia</a>.</span></li>
         </ul>
-      </section>
-    </div>
-
-    <div id="Publications" class="section publication-section">
-      <div class="section-header">
-        <div>
-          <heading>Publications</heading>
-        </div>
-        <div class="publication-filters" aria-label="Filter publications by research domain">
-          <button class="publication-filter-button is-active" type="button" data-publication-domain="all"
-            aria-pressed="true">
-            All
-          </button>
-          <button class="publication-filter-button" type="button" data-publication-domain="discourse-factuality"
-            aria-pressed="false">
-            Discourse &amp; Factuality
-          </button>
-          <button class="publication-filter-button" type="button" data-publication-domain="ai-education"
-            aria-pressed="false">
-            AI + Education
-          </button>
-          <button class="publication-filter-button" type="button" data-publication-domain="multimodal-understanding"
-            aria-pressed="false">
-            Multimodal Understanding
-          </button>
-          <button class="publication-filter-button" type="button" data-publication-domain="ai-law" aria-pressed="false">
-            AI + Law
-          </button>
-        </div>
-      </div>
-      <table
-        style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
-
-        <tbody>
-          <tr class="publication-group-heading publication-group-selected">
-            <th colspan="2" scope="rowgroup">Selected publications</th>
-          </tr>
-          <tr class="publication-group-heading publication-group-all">
-            <th colspan="2" scope="rowgroup">All publications</th>
-          </tr>
-          <!-- LAW 2026 paper -->
-          <tr class="publication-row" data-domains="discourse-factuality" data-featured="true" data-no-thumbnail="true">
-            <td width="100%" valign="middle">
-              <a href="https://aclanthology.org/2026.law-main.12/">
-                <papertitle>Revisiting Faithfulness Annotations for Long-form Summaries</papertitle>
-              </a>
-              <br>
-              <b>Yang Zhong</b>, <a href="https://janetlauyeung.github.io/">Yang Janet Liu*</a>, <a
-                href="https://people.cs.pitt.edu/~litman/">Diane Litman*</a>
-              <br>
-              <em>LAW</em>, 2026
-              <br>
-              <button class="bibButton" id="bibButton2026law">
-                <bf>Show BibTeX</bf>
-              </button>
-              <script>
-                document.addEventListener("DOMContentLoaded", function () {
-                  var bibButton = document.getElementById("bibButton2026law");
-                  var bibliography = document.getElementById("bibliography2026law");
-
-                  bibButton.addEventListener("click", function () {
-                    if (bibliography.style.display === "none") {
-                      bibliography.style.display = "block";
-                      bibButton.innerHTML = "<bf>Hide BibTeX</bf>";
-                    } else {
-                      bibliography.style.display = "none";
-                      bibButton.innerHTML = "<bf>Show BibTeX</bf>";
-                    }
-                  });
-                });
-              </script>
-              <div id="bibliography2026law" style="display: none;">
-                <div class="bib-entry">
-                  <p class="bib-title">@inproceedings{zhong-etal-2026-revisiting,</p>
-                  <p class="bib-info">title = "Revisiting Faithfulness Annotations for Long-form Summaries",</p>
-                  <p class="bib-info">author = "Zhong, Yang and Liu, Yang Janet and Litman, Diane",</p>
-                  <p class="bib-info">editor = "Liu, Yang Janet and Gessler, Luke",</p>
-                  <p class="bib-info">booktitle = "Proceedings of the 20th Linguistic Annotation Workshop (LAW XX)",</p>
-                  <p class="bib-info">month = jul, year = "2026",</p>
-                  <p class="bib-info">address = "San Diego, California, USA",</p>
-                  <p class="bib-info">publisher = "Association for Computational Linguistics",</p>
-                  <p class="bib-info">url = "<a
-                      href="https://aclanthology.org/2026.law-main.12/">https://aclanthology.org/2026.law-main.12/</a>",
-                  </p>
-                  <p class="bib-info">doi = "10.18653/v1/2026.law-main.12",</p>
-                  <p class="bib-info">pages = "158--172",</p>
-                  <p class="bib-info">}</p>
-                </div>
-              </div>
-            </td>
-          </tr>
-          <!-- EMIP 2026 paper -->
-          <tr class="publication-row" data-domains="ai-education">
-            <td style="padding:20px;width:25%;vertical-align:middle">
-              <img src="images/emip2026_ai_essays.svg" alt="AI-generated essays" width="200" style="border-style: none">
-            </td>
-            <td width="100%" valign="middle">
-              <a href="https://onlinelibrary.wiley.com/doi/abs/10.1111/emip.70013">
-                <papertitle>AI-Generated Essays: Characteristics and Implications on Automated Scoring and
-                  Academic Integrity</papertitle>
-              </a>
-              <br>
-              <b>Yang Zhong</b>, Jiangang Hao, Michael Fauss, Chen Li, Yuan Wang
-              <br>
-              <em>Educational Measurement: Issues and Practice</em>, 2026
-              <br>
-              <button class="bibButton" id="bibButton2026aiessay">
-                <bf>Show BibTeX</bf>
-              </button>
-              <script>
-                document.addEventListener("DOMContentLoaded", function () {
-                  var bibButton = document.getElementById("bibButton2026aiessay");
-                  var bibliography = document.getElementById("bibliography2026aiessay");
-
-                  bibButton.addEventListener("click", function () {
-                    if (bibliography.style.display === "none") {
-                      bibliography.style.display = "block";
-                      bibButton.innerHTML = "<bf>Hide BibTeX</bf>";
-                    } else {
-                      bibliography.style.display = "none";
-                      bibButton.innerHTML = "<bf>Show BibTeX</bf>";
-                    }
-                  });
-                });
-              </script>
-              <div id="bibliography2026aiessay" style="display: none;">
-                <div class="bib-entry">
-                  <p class="bib-title">@article{zhong-etal-2026-ai-generated,</p>
-                  <p class="bib-info">title = "AI-Generated Essays: Characteristics and Implications on Automated
-                    Scoring and Academic Integrity",</p>
-                  <p class="bib-info">author = "Zhong, Yang and Hao, Jiangang and Fauss, Michael and Li, Chen and
-                    Wang, Yuan",</p>
-                  <p class="bib-info">journal = "Educational Measurement: Issues and Practice",</p>
-                  <p class="bib-info">volume = "45",</p>
-                  <p class="bib-info">number = "1",</p>
-                  <p class="bib-info">month = mar, year = "2026",</p>
-                  <p class="bib-info">pages = "e70013",</p>
-                  <p class="bib-info">url = "<a
-                      href="https://onlinelibrary.wiley.com/doi/abs/10.1111/emip.70013">https://onlinelibrary.wiley.com/doi/abs/10.1111/emip.70013</a>",
-                  </p>
-                  <p class="bib-info">doi = "10.1111/emip.70013",</p>
-                  <p class="bib-info">}</p>
-                </div>
-              </div>
-            </td>
-          </tr>
-          <!-- ACL 2025 paper -->
-          <tr class="publication-row" data-domains="ai-education" data-featured="true">
-            <td style="padding:20px;width:25%;vertical-align:middle">
-              <img src="images/acl2025_reflectasp.svg" alt="ReflectASP" width="200" style="border-style: none">
-            </td>
-            <td width="100%" valign="middle">
-              <a href="https://aclanthology.org/2025.acl-long.95/">
-                <papertitle>From Information to Insight: Leveraging LLMs for Open Aspect-Based Educational
-                  Summarization</papertitle>
-              </a>
-              <br>
-              <b>Yang Zhong</b>, <a href="https://people.cs.pitt.edu/~litman/">Diane Litman</a>
-              <br>
-              <em>ACL</em>, 2025
-              <br>
-              <a href="https://github.com/cs329yangzhong/ReflectASP">code</a> /
-              <button class="bibButton" id="bibButton2025reflectasp">
-                <bf>Show BibTeX</bf>
-              </button>
-              <script>
-                document.addEventListener("DOMContentLoaded", function () {
-                  var bibButton = document.getElementById("bibButton2025reflectasp");
-                  var bibliography = document.getElementById("bibliography2025reflectasp");
-
-                  bibButton.addEventListener("click", function () {
-                    if (bibliography.style.display === "none") {
-                      bibliography.style.display = "block";
-                      bibButton.innerHTML = "<bf>Hide BibTeX</bf>";
-                    } else {
-                      bibliography.style.display = "none";
-                      bibButton.innerHTML = "<bf>Show BibTeX</bf>";
-                    }
-                  });
-                });
-              </script>
-              <div id="bibliography2025reflectasp" style="display: none;">
-                <div class="bib-entry">
-                  <p class="bib-title">@inproceedings{zhong-litman-2025-information,</p>
-                  <p class="bib-info">title = "From Information to Insight: Leveraging {LLM}s for Open
-                    Aspect-Based Educational Summarization",</p>
-                  <p class="bib-info">author = "Zhong, Yang and Litman, Diane",</p>
-                  <p class="bib-info">editor = "Che, Wanxiang and Nabende, Joyce and Shutova, Ekaterina and
-                    Pilehvar, Mohammad Taher",</p>
-                  <p class="bib-info">booktitle = "Proceedings of the 63rd Annual Meeting of the Association for
-                    Computational Linguistics (Volume 1: Long Papers)",</p>
-                  <p class="bib-info">month = jul, year = "2025",</p>
-                  <p class="bib-info">address = "Vienna, Austria",</p>
-                  <p class="bib-info">publisher = "Association for Computational Linguistics",</p>
-                  <p class="bib-info">url = "<a
-                      href="https://aclanthology.org/2025.acl-long.95/">https://aclanthology.org/2025.acl-long.95/</a>",
-                  </p>
-                  <p class="bib-info">doi = "10.18653/v1/2025.acl-long.95",</p>
-                  <p class="bib-info">pages = "1914--1947",</p>
-                  <p class="bib-info">}</p>
-                </div>
-              </div>
-            </td>
-          </tr>
-          <!-- Findings ACL 2025 paper -->
-          <tr class="publication-row" data-domains="discourse-factuality" data-featured="true">
-            <td style="padding:20px;width:25%;vertical-align:middle">
-              <img src="images/findings_acl2025_factuality.svg" alt="Factual consistency evaluation" width="200"
-                style="border-style: none">
-            </td>
-            <td width="100%" valign="middle">
-              <a href="https://aclanthology.org/2025.findings-acl.648/">
-                <papertitle>A Tale of Evaluating Factual Consistency: Case Study on Long Document Summarization
-                  Evaluation</papertitle>
-              </a>
-              <br>
-              <b>Yang Zhong</b>, <a href="https://people.cs.pitt.edu/~litman/">Diane Litman</a>
-              <br>
-              <em>Findings of ACL</em>, 2025
-              <br>
-              <button class="bibButton" id="bibButton2025factualitycase">
-                <bf>Show BibTeX</bf>
-              </button>
-              <script>
-                document.addEventListener("DOMContentLoaded", function () {
-                  var bibButton = document.getElementById("bibButton2025factualitycase");
-                  var bibliography = document.getElementById("bibliography2025factualitycase");
-
-                  bibButton.addEventListener("click", function () {
-                    if (bibliography.style.display === "none") {
-                      bibliography.style.display = "block";
-                      bibButton.innerHTML = "<bf>Hide BibTeX</bf>";
-                    } else {
-                      bibliography.style.display = "none";
-                      bibButton.innerHTML = "<bf>Show BibTeX</bf>";
-                    }
-                  });
-                });
-              </script>
-              <div id="bibliography2025factualitycase" style="display: none;">
-                <div class="bib-entry">
-                  <p class="bib-title">@inproceedings{zhong-litman-2025-tale,</p>
-                  <p class="bib-info">title = "A Tale of Evaluating Factual Consistency: Case Study on Long
-                    Document Summarization Evaluation",</p>
-                  <p class="bib-info">author = "Zhong, Yang and Litman, Diane",</p>
-                  <p class="bib-info">editor = "Che, Wanxiang and Nabende, Joyce and Shutova, Ekaterina and
-                    Pilehvar, Mohammad Taher",</p>
-                  <p class="bib-info">booktitle = "Findings of the Association for Computational Linguistics: ACL
-                    2025",</p>
-                  <p class="bib-info">month = jul, year = "2025",</p>
-                  <p class="bib-info">address = "Vienna, Austria",</p>
-                  <p class="bib-info">publisher = "Association for Computational Linguistics",</p>
-                  <p class="bib-info">url = "<a
-                      href="https://aclanthology.org/2025.findings-acl.648/">https://aclanthology.org/2025.findings-acl.648/</a>",
-                  </p>
-                  <p class="bib-info">doi = "10.18653/v1/2025.findings-acl.648",</p>
-                  <p class="bib-info">pages = "12511--12532",</p>
-                  <p class="bib-info">}</p>
-                </div>
-              </div>
-            </td>
-          </tr>
-          <!-- Journal of School Choice 2025 paper -->
-          <tr class="publication-row" data-domains="ai-education">
-            <td style="padding:20px;width:25%;vertical-align:middle">
-              <img src="images/jsc2025_values.svg" alt="Higher education value dimensions" width="200"
-                style="border-style: none">
-            </td>
-            <td width="100%" valign="middle">
-              <a href="https://www.tandfonline.com/doi/abs/10.1080/15582159.2025.2510599">
-                <papertitle>Changing Value Dimensions in Higher Education? Evidence from Faculty Job Postings in
-                  Education, Business, and the Social Sciences</papertitle>
-              </a>
-              <br>
-              Sean Kelly, <b>Yang Zhong</b>, Gizem Guner, Cagla Celik, <a
-                href="https://people.cs.pitt.edu/~litman/">Diane Litman</a>
-              <br>
-              <em>Journal of School Choice</em>, 2025
-              <br>
-              <button class="bibButton" id="bibButton2025jscvalues">
-                <bf>Show BibTeX</bf>
-              </button>
-              <script>
-                document.addEventListener("DOMContentLoaded", function () {
-                  var bibButton = document.getElementById("bibButton2025jscvalues");
-                  var bibliography = document.getElementById("bibliography2025jscvalues");
-
-                  bibButton.addEventListener("click", function () {
-                    if (bibliography.style.display === "none") {
-                      bibliography.style.display = "block";
-                      bibButton.innerHTML = "<bf>Hide BibTeX</bf>";
-                    } else {
-                      bibliography.style.display = "none";
-                      bibButton.innerHTML = "<bf>Show BibTeX</bf>";
-                    }
-                  });
-                });
-              </script>
-              <div id="bibliography2025jscvalues" style="display: none;">
-                <div class="bib-entry">
-                  <p class="bib-title">@article{kelly-etal-2025-changing,</p>
-                  <p class="bib-info">title = "Changing Value Dimensions in Higher Education? Evidence from
-                    Faculty Job Postings in Education, Business, and the Social Sciences",</p>
-                  <p class="bib-info">author = "Kelly, Sean and Zhong, Yang and Guner, Gizem and Celik, Cagla and
-                    Litman, Diane",</p>
-                  <p class="bib-info">journal = "Journal of School Choice",</p>
-                  <p class="bib-info">volume = "19",</p>
-                  <p class="bib-info">number = "4",</p>
-                  <p class="bib-info">month = jun, year = "2025",</p>
-                  <p class="bib-info">pages = "667--685",</p>
-                  <p class="bib-info">url = "<a
-                      href="https://www.tandfonline.com/doi/abs/10.1080/15582159.2025.2510599">https://www.tandfonline.com/doi/abs/10.1080/15582159.2025.2510599</a>",
-                  </p>
-                  <p class="bib-info">doi = "10.1080/15582159.2025.2510599",</p>
-                  <p class="bib-info">}</p>
-                </div>
-              </div>
-            </td>
-          </tr>
-          <!-- NAACL 2025 paper -->
-          <tr class="publication-row" data-domains="discourse-factuality" data-featured="true">
-            <td style="padding:20px;width:25%;vertical-align:middle">
-              <img src="images/naacl2025.jpg" alt="NAACL 2025 discourse-driven evaluation" width="200"
-                style="border-style: none">
-            </td>
-            <td width="100%" valign="middle">
-              <a href="https://aclanthology.org/2025.naacl-long.103/">
-                <papertitle>Discourse-Driven Evaluation: Unveiling Factual Inconsistency in Long Document
-                  Summarization</papertitle>
-              </a>
-              <br>
-              <b>Yang Zhong</b>, <a href="https://people.cs.pitt.edu/~litman/">Diane Litman</a>
-              <br>
-              <em>NAACL</em> (oral), 2025
-              <br>
-              <a href="https://github.com/cs329yangzhong/discourse-driven-summary-factuality-evaluation">code</a>
-              /
-              <a href="data/slides/NAACL_slide_final.pdf">slides</a> /
-              <button class="bibButton" id="bibButton2025naaclfactuality">
-                <bf>Show BibTeX</bf>
-              </button>
-              <script>
-                document.addEventListener("DOMContentLoaded", function () {
-                  var bibButton = document.getElementById("bibButton2025naaclfactuality");
-                  var bibliography = document.getElementById("bibliography2025naaclfactuality");
-
-                  bibButton.addEventListener("click", function () {
-                    if (bibliography.style.display === "none") {
-                      bibliography.style.display = "block";
-                      bibButton.innerHTML = "<bf>Hide BibTeX</bf>";
-                    } else {
-                      bibliography.style.display = "none";
-                      bibButton.innerHTML = "<bf>Show BibTeX</bf>";
-                    }
-                  });
-                });
-              </script>
-              <div id="bibliography2025naaclfactuality" style="display: none;">
-                <div class="bib-entry">
-                  <p class="bib-title">@inproceedings{zhong-litman-2025-discourse,</p>
-                  <p class="bib-info">title = "Discourse-Driven Evaluation: Unveiling Factual Inconsistency in
-                    Long Document Summarization",</p>
-                  <p class="bib-info">author = "Zhong, Yang and Litman, Diane",</p>
-                  <p class="bib-info">editor = "Chiruzzo, Luis and Ritter, Alan and Wang, Lu",</p>
-                  <p class="bib-info">booktitle = "Proceedings of the 2025 Conference of the Nations of the
-                    Americas Chapter of the Association for Computational Linguistics: Human Language Technologies
-                    (Volume 1: Long Papers)",</p>
-                  <p class="bib-info">month = apr, year = "2025",</p>
-                  <p class="bib-info">address = "Albuquerque, New Mexico",</p>
-                  <p class="bib-info">publisher = "Association for Computational Linguistics",</p>
-                  <p class="bib-info">url = "<a
-                      href="https://aclanthology.org/2025.naacl-long.103/">https://aclanthology.org/2025.naacl-long.103/</a>",
-                  </p>
-                  <p class="bib-info">doi = "10.18653/v1/2025.naacl-long.103",</p>
-                  <p class="bib-info">pages = "2050--2073",</p>
-                  <p class="bib-info">}</p>
-                </div>
-              </div>
-            </td>
-          </tr>
-          <!-- NAACL 2025 paper2 -->
-          <tr class="publication-row" data-domains="multimodal-understanding" data-featured="true">
-            <td style="padding:20px;width:25%;vertical-align:middle">
-              <img src="images/2025sign.jpg" alt="NAACL 2025 signed language alignment" width="200"
-                style="border-style: none">
-            </td>
-            <td width="100%" valign="middle">
-              <a href="https://aclanthology.org/2025.naacl-long.202/">
-                <papertitle>How to Align Multiple Signed Language Corpora for Better Sign-to-Sign
-                  Translations?</papertitle>
-              </a>
-              <br>
-              <a href="https://merterm.github.io/">Mert Inan</a>, <b>Yang Zhong</b>, Vidya Ganesh, <a
-                href="https://www.malihealikhani.com/">Malihe Alikhani</a>
-              <br>
-              <em>NAACL</em>, 2025
-              <br>
-              <a href="https://github.com/Merterm/sign2sign">code</a> /
-              <button class="bibButton" id="bibButton2025naaclsign">
-                <bf>Show BibTeX</bf>
-              </button>
-              <script>
-                document.addEventListener("DOMContentLoaded", function () {
-                  var bibButton = document.getElementById("bibButton2025naaclsign");
-                  var bibliography = document.getElementById("bibliography2025naaclsign");
-
-                  bibButton.addEventListener("click", function () {
-                    if (bibliography.style.display === "none") {
-                      bibliography.style.display = "block";
-                      bibButton.innerHTML = "<bf>Hide BibTeX</bf>";
-                    } else {
-                      bibliography.style.display = "none";
-                      bibButton.innerHTML = "<bf>Show BibTeX</bf>";
-                    }
-                  });
-                });
-              </script>
-              <div id="bibliography2025naaclsign" style="display: none;">
-                <div class="bib-entry">
-                  <p class="bib-title">@inproceedings{inan-etal-2025-align,</p>
-                  <p class="bib-info">title = "How to Align Multiple Signed Language Corpora for Better
-                    Sign-to-Sign Translations?",</p>
-                  <p class="bib-info">author = "Inan, Mert and Zhong, Yang and Ganesh, Vidya and Alikhani,
-                    Malihe",</p>
-                  <p class="bib-info">editor = "Chiruzzo, Luis and Ritter, Alan and Wang, Lu",</p>
-                  <p class="bib-info">booktitle = "Proceedings of the 2025 Conference of the Nations of the
-                    Americas Chapter of the Association for Computational Linguistics: Human Language Technologies
-                    (Volume 1: Long Papers)",</p>
-                  <p class="bib-info">month = apr, year = "2025",</p>
-                  <p class="bib-info">address = "Albuquerque, New Mexico",</p>
-                  <p class="bib-info">publisher = "Association for Computational Linguistics",</p>
-                  <p class="bib-info">url = "<a
-                      href="https://aclanthology.org/2025.naacl-long.202/">https://aclanthology.org/2025.naacl-long.202/</a>",
-                  </p>
-                  <p class="bib-info">doi = "10.18653/v1/2025.naacl-long.202",</p>
-                  <p class="bib-info">pages = "4003--4016",</p>
-                  <p class="bib-info">}</p>
-                </div>
-              </div>
-            </td>
-          </tr>
-
-          <tr class="publication-row" data-domains="multimodal-understanding">
-            <!-- REFLECTSUMM paper -->
-            <td style="padding:20px;width:25%;vertical-align:middle">
-              <img src="images/meme.jpg" alt="PontTuset" width="200" style="border-style: none">
-            </td>
-            <td width="100%" valign="middle">
-              <a
-                href="https://openaccess.thecvf.com/content/CVPR2024W/MULA/html/Zhong_Multimodal_Understanding_of_Memes_with_Fair_Explanations_CVPRW_2024_paper.html">
-                <papertitle> Multimodal Understanding of Memes with Fair Explanations
-                </papertitle>
-              </a>
-              <br>
-              <b>Yang Zhong</b>, <a href="https://bhimanbaghel.github.io/">Bhiman Kumar Baghel</a>
-              <br>
-
-              <em>The 7th Multimodal Learning and Applications Workshop In CVPR 2024</em>, 2024
-              <br>
-
-              <!-- <a href="data/PontTusetTPAMI2017.bib">BibTeX</a> / -->
-              <a href="https://github.com/bhimanbaghel/FiME">
-                code</a> /
-              <a href="data/MULA Presenattion.pdf">
-                slides</a> /
-              <a href="https://www.youtube.com/watch?v=QneZ9v0THrI">
-                video</a> /
-              <button class="bibButton" id="bibButton061523">
-                <bf>Show BibTeX</bf>
-              </button>
-              <script>
-                document.addEventListener("DOMContentLoaded", function () {
-                  var bibButton = document.getElementById("bibButton061523");
-                  var bibliography = document.getElementById("bibliography061523");
-
-                  bibButton.addEventListener("click", function () {
-                    if (bibliography.style.display === "none") {
-                      bibliography.style.display = "block";
-                      bibButton.innerHTML = "<bf>Hide BibTeX</bf>";
-                    } else {
-                      bibliography.style.display = "none";
-                      bibButton.innerHTML = "<bf>Show BibTeX</bf>";
-                    }
-                  });
-                });
-              </script>
-
-              <div id="bibliography061523" style="display: none;">
-
-                <div class="bib-entry">
-                  <p class="bib-title">@InProceedings{Zhong_2024_CVPR,</p>
-                  <p class="bib-info">author = "Zhong, Yang and Baghel, Bhiman Kumar",</p>
-                  <p class="bib-info">title = "Multimodal Understanding of Memes with Fair Explanations",</p>
-                  <p class="bib-info">booktitle = "Proceedings of the IEEE/CVF Conference on Computer Vision and
-                    Pattern Recognition (CVPR) Workshops",</p>
-                  <p class="bib-info">month = {June},</p>
-                  <p class="bib-info">year = {2024},</p>
-                  <p class="bib-info">pages = "2007-2017",</p>
-                </div>
-
-              </div>
-
-            </td>
-          </tr>
-
-          <tr class="publication-row" data-domains="ai-education">
-            <!-- REFLECTSUMM paper -->
-            <td style="padding:20px;width:25%;vertical-align:middle">
-              <img src="images/reflectsumm.jpg" alt="PontTuset" width="200" style="border-style: none">
-            </td>
-            <td width="100%" valign="middle">
-              <a href="https://aclanthology.org/2024.lrec-main.1207/">
-                <papertitle> ReflectSumm: A Benchmark for Course Reflection Summarization
-                </papertitle>
-              </a>
-              <br>
-              <b>Yang Zhong*</b>, <a href="https://engsalem.github.io/">Mohamed
-                Elaraby*</a>, <a href="https://people.cs.pitt.edu/~litman/">Diane Litman</a>, <a
-                href="https://scholar.google.com/citations?user=ZKSN8A4AAAAJ&hl=en">
-                Ahmed Ashraf Butt</a>, <a
-                href="http://www.muhsin.me/?_ga=2.29551359.1343014307.1711922144-1174339260.1709791414">
-                Muhsin Menekse</a>
-
-              <br>
-              <strong>* indicates
-                equal contribution</strong>
-              <br>
-              <em>The 2024 Joint International Conference on Computational Linguistics, Language Resources and
-                Evaluation (LREC-COLING 2024)</em>, 2024
-              <br>
-              <a href="https://arxiv.org/abs/2403.19012">arxiv</a> /
-              <!-- <a href="data/PontTusetTPAMI2017.bib">BibTeX</a> / -->
-              <a href="https://github.com/EngSalem/ReflectSUMM">
-                code</a> /
-              <a href="data/reflectsumm-lrec-coling.pdf">
-                slides</a> /
-              <a href="https://drive.google.com/file/d/1mE9B-9ppgVXixOvjZsEIFpBVz3ZTwU1G/view?usp=sharing">
-                video</a> /
-              <button class="bibButton" id="bibButton0315">
-                <bf>Show BibTeX</bf>
-              </button>
-              <script>
-                document.addEventListener("DOMContentLoaded", function () {
-                  var bibButton = document.getElementById("bibButton0315");
-                  var bibliography = document.getElementById("bibliography0315");
-
-                  bibButton.addEventListener("click", function () {
-                    if (bibliography.style.display === "none") {
-                      bibliography.style.display = "block";
-                      bibButton.innerHTML = "<bf>Hide BibTeX</bf>";
-                    } else {
-                      bibliography.style.display = "none";
-                      bibButton.innerHTML = "<bf>Show BibTeX</bf>";
-                    }
-                  });
-                });
-              </script>
-
-              <div id="bibliography0315" style="display: none;">
-                <div class="bib-entry">
-                  <p class="bib-title">@inproceedings{elaraby-etal-2024-reflectsumm,</p>
-                  <p class="bib-info">title = "ReflectSumm: A Benchmark for Course Reflection Summarization",</p>
-                  <p class="bib-info">author = "Zhong, Yang and Elaraby, Mohamed and Litman, Diane and Butt, Ahmed
-                    Ashraf and Menekse, Muhsin",</p>
-                  <p class="bib-info">editor = "Calzolari, Nicoletta and Kan, Min-Yen and Hoste, Veronique and
-                    Lenci, Alessandro and Sakti, Sakriani and Xue, Nianwen",</p>
-                  <p class="bib-info">booktitle = "Proceedings of the 2024 Joint International Conference on
-                    Computational Linguistics, Language Resources and Evaluation (LREC-COLING 2024)",</p>
-                  <p class="bib-info">month = may, year = "2024",</p>
-                  <p class="bib-info">address = "Torino, Italia",</p>
-                  <p class="bib-info">publisher = "ELRA and ICCL",</p>
-                  <p class="bib-info">url = "<a
-                      href="https://aclanthology.org/2024.lrec-main.1207">https://aclanthology.org/2024.lrec-main.1207</a>",
-                  </p>
-                  <p class="bib-info">pages = "13819--13846",</p>
-                  <p class="bib-info">abstract = "This paper introduces ReflectSumm, a novel summarization dataset
-                    specifically designed for summarizing students' reflective writing. The goal of ReflectSumm is
-                    to facilitate developing and evaluating novel summarization techniques tailored to real-world
-                    scenarios with little training data, with potential implications in the opinion summarization
-                    domain in general and the educational domain in particular. The dataset encompasses a diverse
-                    range of summarization tasks and includes comprehensive metadata, enabling the exploration of
-                    various research questions and supporting different applications. To showcase its utility, we
-                    conducted extensive evaluations using multiple state-of-the-art baselines. The results provide
-                    benchmarks for facilitating further research in this area.",</p>
-                </div>
-              </div>
-
-            </td>
-          </tr>
-
-          <tr class="publication-row" data-domains="multimodal-understanding">
-            <td style="padding:20px;width:25%;vertical-align:middle">
-              <img src="images/imageArg.jpg" alt="PontTuset" width="200" style="border-style: none">
-            </td>
-            <td width="100%" valign="middle">
-              <a href="https://aclanthology.org/2023.argmining-1.12/">
-                <papertitle> Overview of ImageArg-2023: The First Shared Task in Multimodal Argument Mining
-                </papertitle>
-              </a>
-              <br>
-              <a href="https://people.cs.pitt.edu/~zhexiong/">Zhexiong Liu</a>, <a
-                href="https://engsalem.github.io/">Mohamed Elaraby*</a>, <strong>Yang Zhong*</strong>, <a
-                href="https://people.cs.pitt.edu/~litman/">
-                Diane Litman</a>
-              <br>
-              <strong>* indicates
-                equal contribution</strong>
-              <br>
-              <em>The 10th Argument Mining Workshop in EMNLP</em>, 2023
-              <br>
-              <a href="https://arxiv.org/abs/2310.12172">arxiv</a> /
-              <!-- <a href="data/PontTusetTPAMI2017.bib">BibTeX</a> / -->
-              <a href="https://imagearg.github.io/">
-                code</a> /
-              <button class="bibButton" id="bibButton0224">
-                <bf>Show BibTeX</bf>
-              </button>
-              <script>
-                document.addEventListener("DOMContentLoaded", function () {
-                  var bibButton = document.getElementById("bibButton0224");
-                  var bibliography = document.getElementById("bibliography0224");
-
-                  bibButton.addEventListener("click", function () {
-                    if (bibliography.style.display === "none") {
-                      bibliography.style.display = "block";
-                      bibButton.innerHTML = "<bf>Hide BibTeX</bf>";
-                    } else {
-                      bibliography.style.display = "none";
-                      bibButton.innerHTML = "<bf>Show BibTeX</bf>";
-                    }
-                  });
-                });
-              </script>
-
-              <div id="bibliography0224" style="display: none;">
-                <div class="bib-entry">
-                  <p class="bib-title">@inproceedings{liu-etal-2023-overview,</p>
-                  <p class="bib-info">title = "Overview of {I}mage{A}rg-2023: The First Shared Task in Multimodal
-                    Argument Mining",</p>
-                  <p class="bib-info">author = "Liu, Zhexiong and Elaraby, Mohamed and Zhong, Yang and Litman,
-                    Diane",</p>
-                  <p class="bib-info">editor = "Alshomary, Milad and Chen, Chung-Chi and Muresan, Smaranda and
-                    Park, Joonsuk and Romberg, Julia",</p>
-                  <p class="bib-info">booktitle = "Proceedings of the 10th Workshop on Argument Mining",</p>
-                  <p class="bib-info">month = dec, year = "2023",</p>
-                  <p class="bib-info">address = "Singapore",</p>
-                  <p class="bib-info">publisher = "Association for Computational Linguistics",</p>
-                  <p class="bib-info">url = "<a
-                      href="https://aclanthology.org/2023.argmining-1.12">https://aclanthology.org/2023.argmining-1.12</a>",
-                  </p>
-                  <p class="bib-info">doi = "10.18653/v1/2023.argmining-1.12",</p>
-                  <p class="bib-info">pages = "120--132",</p>
-                  <p class="bib-info">abstract = "This paper presents an overview of the ImageArg shared task, the
-                    first multimodal Argument Mining shared task co-located with the 10th Workshop on Argument
-                    Mining at EMNLP 2023. The shared task comprises two classification subtasks - (1) Subtask-A:
-                    Argument Stance Classification; (2) Subtask-B: Image Persuasiveness Classification. The former
-                    determines the stance of a tweet containing an image and a piece of text toward a
-                    controversial topic (e.g., gun control and abortion). The latter determines whether the image
-                    makes the tweet text more persuasive. The shared task received 31 submissions for Subtask-A
-                    and 21 submissions for Subtask-B from 9 different teams across 6 countries. The top submission
-                    in Subtask-A achieved an F1-score of 0.8647 while the best submission in Subtask-B achieved an
-                    F1-score of 0.5561.", </p>
-            </td>
-          </tr>
-
-
-          <tr class="publication-row" data-domains="ai-law" onmouseout="nerfsuper_stop()"
-            onmouseover="nerfsuper_start()">
-            <td style="padding:20px;width:25%;vertical-align:middle">
-              <img src='images/aacl2023_strong.jpg' alt="PontTuset" width="200">
-            </td>
-            <td width="100%" valign="middle">
-              <a href="https://aclanthology.org/2023.findings-ijcnlp.37/">
-                <papertitle>STRONG -- Structure Controllable Legal Opinion Summary Generation
-                </papertitle>
-              </a>
-              <br>
-              <strong href="yangzhongcs.com">Yang Zhong
-              </strong>,
-              <a href="https://people.cs.pitt.edu/~litman/">Diane Litman</a>
-              <br>
-              <em>Findings of IJCNLP-AACL</em>, 2023
-              <br>
-
-              <!-- <a href="http://yenchenlin.me/nerf-supervision/">project page</a> / -->
-              <a href="https://arxiv.org/abs/2309.17280">arxiv</a> /
-              <!-- <a href="https://www.youtube.com/watch?v=_zN-wVwPH1s">video</a> / -->
-              <a href="https://github.com/cs329yangzhong/STRONG">code</a> /
-              <a href="data/slides/AACL-STRONG_slides [Autosaved].pptx.pdf">slides</a>
-              /
-              <button class="bibButton" id="bibButton1123">
-                <bf>Show BibTeX</bf>
-              </button>
-              <script>
-                document.addEventListener("DOMContentLoaded", function () {
-                  var bibButton = document.getElementById("bibButton1123");
-                  var bibliography = document.getElementById("bibliography1123");
-
-                  bibButton.addEventListener("click", function () {
-                    if (bibliography.style.display === "none") {
-                      bibliography.style.display = "block";
-                      bibButton.innerHTML = "<bf>Hide BibTeX</bf>";
-                    } else {
-                      bibliography.style.display = "none";
-                      bibButton.innerHTML = "<bf>Show BibTeX</bf>";
-                    }
-                  });
-                });
-              </script>
-              <div id="bibliography1123" style="display: none;">
-
-                <div class="bib-entry">
-                  <p class="bib-title">@inproceedings{zhong-litman-2023-strong,</p>
-                  <p class="bib-info">title = "{STRONG} {--} Structure Controllable Legal Opinion Summary
-                    Generation",</p>
-                  <p class="bib-info">author = "Zhong, Yang and Litman, Diane",</p>
-                  <p class="bib-info">editor = "Park, Jong C. and Arase, Yuki and Hu, Baotian and Lu, Wei and
-                    Wijaya, Derry and Purwarianti, Ayu and Krisnadhi, Adila Alfa",</p>
-                  <p class="bib-info">booktitle = "Findings of the Association for Computational Linguistics:
-                    IJCNLP-AACL 2023 (Findings)",</p>
-                  <p class="bib-info">month = nov, year = "2023",</p>
-                  <p class="bib-info">address = "Nusa Dua, Bali",</p>
-                  <p class="bib-info">publisher = "Association for Computational Linguistics",</p>
-                  <p class="bib-info">url = "<a
-                      href="https://aclanthology.org/2023.findings-ijcnlp.37">https://aclanthology.org/2023.findings-ijcnlp.37</a>",
-                  </p>
-                  <p class="bib-info">pages = "431--448",</p>
-                  <p class="bib-info">}</p>
-                  </ul>
-                </div>
-              </div>
-              <p></p>
-              <!-- <p>NeRF works better than RGB-D cameras or multi-view stereo when learning object descriptors.</p> -->
-            </td>
-          </tr>
-
-          <tr class="publication-row" data-domains="ai-law" onmouseout="nerfsuper_stop()"
-            onmouseover="nerfsuper_start()">
-            <td style="padding:20px;width:25%;vertical-align:middle">
-              <img src='images/acl2023_argument.jpg' alt="PontTuset" width="200">
-            </td>
-            <td width="100%" valign="middle">
-              <a href="https://aclanthology.org/2023.findings-acl.481/">
-                <papertitle>Towards Argument-Aware Abstractive Summarization of Long Legal Opinions with Summary
-                  Reranking
-                </papertitle>
-              </a>
-              <br>
-              <a href="https://engsalem.github.io/">Mohamed Elaraby</a>, <strong href="yangzhongcs.com">Yang Zhong
-              </strong>,
-              <a href="https://people.cs.pitt.edu/~litman/">Diane Litman</a>
-              <br>
-              <em>Findings of ACL</em>, 2023
-              <br>
-
-              <!-- <a href="http://yenchenlin.me/nerf-supervision/">project page</a> / -->
-              <a href="https://arxiv.org/pdf/2306.00672.pdf">arxiv</a> /
-              <!-- <a href="https://www.youtube.com/watch?v=_zN-wVwPH1s">video</a> / -->
-              <a href="https://github.com/EngSalem/legalSummReranking">code</a> / <a
-                href="data/acl2023_reranking_poster.pdf">poster</a>
-              /
-              <button class="bibButton" id="bibButton1">
-                <bf>Show BibTeX</bf>
-              </button>
-              <script>
-                document.addEventListener("DOMContentLoaded", function () {
-                  var bibButton = document.getElementById("bibButton1");
-                  var bibliography = document.getElementById("bibliography");
-
-                  bibButton.addEventListener("click", function () {
-                    if (bibliography.style.display === "none") {
-                      bibliography.style.display = "block";
-                      bibButton.innerHTML = "<bf>Hide BibTeX</bf>";
-                    } else {
-                      bibliography.style.display = "none";
-                      bibButton.innerHTML = "<bf>Show BibTeX</bf>";
-                    }
-                  });
-                });
-              </script>
-              <div id="bibliography" style="display: none;">
-
-                <div class="bib-entry">
-                  <p class="bib-title">@inproceedings{elaraby-etal-2023-towards,</p>
-                  <p class="bib-info">title = "Towards Argument-Aware Abstractive Summarization of Long Legal
-                    Opinions with Summary Reranking",</p>
-                  <p class="bib-info">author = "Elaraby, Mohamed and Zhong, Yang and Litman, Diane",</p>
-                  <p class="bib-info">booktitle = "Findings of the Association for Computational Linguistics: ACL
-                    2023",</p>
-                  <p class="bib-info">month = jul, year = "2023", address = "Toronto, Canada",</p>
-                  <p class="bib-info">publisher = "Association for Computational Linguistics",</p>
-                  <p class="bib-info">url = "<a
-                      href="https://aclanthology.org/2023.findings-acl.481">https://aclanthology.org/2023.findings-acl.481</a>",
-                  </p>
-                  <p class="bib-info">doi = "10.18653/v1/2023.findings-acl.481",</p>
-                  <p class="bib-info">pages = "7601--7612",</p>
-                  <p class="bib-info">abstract = "We propose a simple approach for the abstractive summarization
-                    of
-                    long legal opinions that takes into account the argument structure of the document. Legal
-                    opinions often contain complex and nuanced argumentation, making it challenging to generate a
-                    concise summary that accurately captures the main points of the legal opinion. Our approach
-                    involves using argument role information to generate multiple candidate summaries, then
-                    reranking these candidates based on alignment with the document{'}s argument structure. We
-                    demonstrate the effectiveness of our approach on a dataset of long legal opinions and show
-                    that
-                    it outperforms several strong baselines.",</p>
-                  <p class="bib-info">}</p>
-                </div>
-
-
-                </ul>
-              </div>
-
-              <p></p>
-              <!-- <p>NeRF works better than RGB-D cameras or multi-view stereo when learning object descriptors.</p> -->
-            </td>
-          </tr>
-
-
-
-          <tr class="publication-row" data-domains="ai-law" onmouseout="nerfsuper_stop()"
-            onmouseover="nerfsuper_start()">
-            <td style="padding:20px;width:25%;vertical-align:middle">
-              <img src='images/legal_structure.jpg' width="190">
-            </td>
-            <td width="100%" valign="middle">
-              <a href="https://aclanthology.org/2022.nllp-1.30/">
-                <papertitle>Computing and Exploiting Document Structure to Improve Unsupervised Extractive
-                  Summarization of Legal Case Decisions
-                </papertitle>
-              </a>
-              <br>
-              <strong href="yangzhongcs.com">Yang Zhong </strong>,
-              <a href="https://people.cs.pitt.edu/~litman/">Diane Litman</a>
-              <br>
-              <em>NLLP Worshop in EMNLP</em>, 2022
-              <br>
-
-              <!-- <a href="http://yenchenlin.me/nerf-supervision/">project page</a> / -->
-              <a href="https://arxiv.org/abs/2211.03229">arxiv</a> /
-              <a href="https://aclanthology.org/2022.nllp-1.30.mp4">video</a> /
-              <a href="https://github.com/cs329yangzhong/DocumentStructureLegalSum">code</a> /
-
-              <button class="bibButton" id="bibButton2">
-                <bf>Show BibTeX</bf>
-              </button>
-              <script>
-                document.addEventListener("DOMContentLoaded", function () {
-                  var bibButton = document.getElementById("bibButton2");
-                  var bibliography = document.getElementById("bibliography2");
-
-                  bibButton.addEventListener("click", function () {
-                    if (bibliography.style.display === "none") {
-                      bibliography.style.display = "block";
-                      bibButton.innerHTML = "<bf>Hide BibTeX</bf>";
-                    } else {
-                      bibliography.style.display = "none";
-                      bibButton.innerHTML = "<bf>Show BibTeX</bf>";
-                    }
-                  });
-                });
-              </script>
-              <div id="bibliography2" style="display: none;">
-
-                <div class="bib-entry">
-                  <p class="bib-title">@inproceedings{zhong-litman-2022-computing,</p>
-                  <p class="bib-info">title = "Computing and Exploiting Document Structure to Improve Unsupervised
-                    Extractive Summarization of Legal Case Decisions",</p>
-                  <p class="bib-info">author = "Zhong, Yang and Litman, Diane",</p>
-                  <p class="bib-info">booktitle = "Proceedings of the Natural Legal Language Processing Workshop
-                    2022",</p>
-                  <p class="bib-info">month = dec, year = "2022",</p>
-                  <p class="bib-info">address = "Abu Dhabi, United Arab Emirates (Hybrid)",</p>
-                  <p class="bib-info">publisher = "Association for Computational Linguistics",</p>
-                  <p class="bib-info">url = "<a
-                      href="https://aclanthology.org/2022.nllp-1.30">https://aclanthology.org/2022.nllp-1.30</a>",
-                  </p>
-                  <p class="bib-info">doi = "10.18653/v1/2022.nllp-1.30",</p>
-                  <p class="bib-info">pages = "322--337",</p>
-                  <p class="bib-info">abstract = "Though many algorithms can be used to automatically summarize
-                    legal case decisions, most fail to incorporate domain knowledge about how important sentences
-                    in
-                    a legal decision relate to a representation of its document structure. For example, analysis
-                    of
-                    a legal case sum- marization dataset demonstrates that sentences serving different types of
-                    argumentative roles in the decision appear in different sections of the document. In this
-                    work,
-                    we propose an unsupervised graph-based ranking model that uses a reweighting algorithm to
-                    exploit properties of the document structure of legal case decisions. We also explore the
-                    impact
-                    of using different methods to compute the document structure. Results on the Canadian Legal
-                    Case
-                    Law dataset show that our proposed method outperforms several strong baselines.",</p>
-                  <p class="bib-info">}</p>
-                </div>
-
-
-
-                </ul>
-              </div>
-
-              <p></p>
-              <!-- <p>NeRF works better than RGB-D cameras or multi-view stereo when learning object descriptors.</p> -->
-            </td>
-          </tr>
-
-
-          <tr class="publication-row" data-domains="multimodal-understanding">
-            <td style="padding:20px;width:25%;vertical-align:middle">
-              <img src="images/sign_intensification.jpg" alt="PontTuset" width="200" style="border-style: none">
-            </td>
-            <td width="100%" valign="middle">
-              <a href="https://aclanthology.org/2022.findings-acl.228/">
-                <papertitle>Modeling Intensification for Sign Language Generation: A Computational Approach
-                </papertitle>
-              </a>
-              <br>
-              <a href="http://merterm.github.io/">Mert Inan*</a>, <a href="https://sabithsn.github.io/">Sabit
-                Hassan*</a>, <strong>Yang Zhong*</strong>, <a href="https://vl2.gallaudet.edu/people/lorna-quandt">
-                Lorna Quandt</a>, <a href="https://www.malihealikhani.com/">Malihe Alikhani</a>
-              <br>
-              <strong>* indicates
-                equal first authorship</strong>
-              <br>
-              <em>Findings of ACL</em>, 2022
-              <br>
-              <a href="https://arxiv.org/abs/2203.09679">arxiv</a> /
-              <!-- <a href="data/PontTusetTPAMI2017.bib">BibTeX</a> / -->
-              <a href="https://github.com/merterm/modeling-intensification-for-slg">
-                code</a> / <a href="https://aclanthology.org/2022.findings-acl.228.mp4">video</a> /
-              <button class="bibButton" id="bibButton3">
-                <bf>Show BibTeX</bf>
-              </button>
-              <script>
-                document.addEventListener("DOMContentLoaded", function () {
-                  var bibButton = document.getElementById("bibButton3");
-                  var bibliography = document.getElementById("bibliography3");
-
-                  bibButton.addEventListener("click", function () {
-                    if (bibliography.style.display === "none") {
-                      bibliography.style.display = "block";
-                      bibButton.innerHTML = "<bf>Hide BibTeX</bf>";
-                    } else {
-                      bibliography.style.display = "none";
-                      bibButton.innerHTML = "<bf>Show BibTeX</bf>";
-                    }
-                  });
-                });
-              </script>
-              <div id="bibliography3" style="display: none;">
-                <div class="bib-entry">
-                  <p class="bib-title">@inproceedings{inan-etal-2022-modeling,</p>
-                  <p class="bib-info">title = "Modeling Intensification for Sign Language Generation: A
-                    Computational Approach",</p>
-                  <p class="bib-info">author = "Inan, Mert and Zhong, Yang and Hassan, Sabit and Quandt, Lorna and
-                    Alikhani, Malihe",</p>
-                  <p class="bib-info">booktitle = "Findings of the Association for Computational Linguistics: ACL
-                    2022",</p>
-                  <p class="bib-info">month = may, year = "2022",</p>
-                  <p class="bib-info">address = "Dublin, Ireland",</p>
-                  <p class="bib-info">publisher = "Association for Computational Linguistics",</p>
-                  <p class="bib-info">url = "<a
-                      href="https://aclanthology.org/2022.findings-acl.228">https://aclanthology.org/2022.findings-acl.228</a>",
-                  </p>
-                  <p class="bib-info">doi = "10.18653/v1/2022.findings-acl.228",</p>
-                  <p class="bib-info">pages = "2897--2911",</p>
-                  <p class="bib-info">abstract = "End-to-end sign language generation models do not accurately
-                    represent the prosody in sign language. A lack of temporal and spatial variations leads to
-                    poor-quality generated presentations that confuse human interpreters. In this paper, we aim to
-                    improve the prosody in generated sign languages by modeling intensification in a data-driven
-                    manner. We present different strategies grounded in linguistics of sign language that inform
-                    how
-                    intensity modifiers can be represented in gloss annotations. To employ our strategies, we
-                    first
-                    annotate a subset of the benchmark PHOENIX-14T, a German Sign Language dataset, with different
-                    levels of intensification. We then use a supervised intensity tagger to extend the annotated
-                    dataset and obtain labels for the remaining portion of it. This enhanced dataset is then used
-                    to
-                    train state-of-the-art transformer models for sign language generation. We find that our
-                    efforts
-                    in intensification modeling yield better results when evaluated with automatic metrics. Human
-                    evaluation also indicates a higher preference of the videos generated using our model.",</p>
-                  <p class="bib-info">}</p>
-                </div>
-
-
-
-                </ul>
-              </div>
-              <p></p>
-              <!-- <p>We produce state-of-the-art contours, regions and object candidates, and we compute normalized-cuts
-                    eigenvectors 20&times faster.</p>
-                  <p>This paper subsumes our CVPR 2014 paper.</p> -->
-            </td>
-          </tr>
-
-          <tr class="publication-row" data-domains="discourse-factuality">
-            <td style="padding:20px;width:25%;vertical-align:middle">
-              <img src="images/wiki_bias.jpg" alt="PontTuset" width="200" style="border-style: none">
-            </td>
-            <td width="100%" valign="middle">
-              <a href="https://aclanthology.org/2021.findings-emnlp.155/">
-                <papertitle>WIKIBIAS: Detecting Multi-Span Subjective Biases in Language
-                </papertitle>
-              </a>
-              <br>
-              <strong>Yang Zhong</strong>, <a href="https://jingfengyang.github.io/">Jingfeng Yang</a>, <a
-                href="https://cs.stanford.edu/~diyiy/">
-                Diyi Yang</a>, <a href="https://cocoxu.github.io/">Wei Xu</a>
-
-
-              <br>
-              <em>Findings of EMNLP</em>, 2021
-              <br>
-              <!-- <a href="https://arxiv.org/abs/2203.09679">arxiv</a> / -->
-              <!-- <a href="data/PontTusetTPAMI2017.bib">BibTeX</a> / -->
-              <a href="https://github.com/cs329yangzhong/WIKIBIAS">
-                code</a> /
-              <button class="bibButton" id="bibButton4">
-                <bf>Show BibTeX</bf>
-              </button>
-              <script>
-                document.addEventListener("DOMContentLoaded", function () {
-                  var bibButton = document.getElementById("bibButton4");
-                  var bibliography = document.getElementById("bibliography4");
-
-                  bibButton.addEventListener("click", function () {
-                    if (bibliography.style.display === "none") {
-                      bibliography.style.display = "block";
-                      bibButton.innerHTML = "<bf>Hide BibTeX</bf>";
-                    } else {
-                      bibliography.style.display = "none";
-                      bibButton.innerHTML = "<bf>Show BibTeX</bf>";
-                    }
-                  });
-                });
-              </script>
-              <div id="bibliography4" style="display: none;">
-                <div class="bib-entry">
-                  <p class="bib-title">@inproceedings{zhong-etal-2021-wikibias-detecting,</p>
-                  <p class="bib-info">title = "{WIKIBIAS}: Detecting Multi-Span Subjective Biases in Language",
-                  </p>
-                  <p class="bib-info">author = "Zhong, Yang and Yang, Jingfeng and Xu, Wei and Yang, Diyi",</p>
-                  <p class="bib-info">booktitle = "Findings of the Association for Computational Linguistics:
-                    EMNLP
-                    2021",</p>
-                  <p class="bib-info">month = nov, year = "2021",</p>
-                  <p class="bib-info">address = "Punta Cana, Dominican Republic",</p>
-                  <p class="bib-info">publisher = "Association for Computational Linguistics",</p>
-                  <p class="bib-info">url = "<a
-                      href="https://aclanthology.org/2021.findings-emnlp.155">https://aclanthology.org/2021.findings-emnlp.155</a>",
-                  </p>
-                  <p class="bib-info">doi = "10.18653/v1/2021.findings-emnlp.155",</p>
-                  <p class="bib-info">pages = "1799--1814",</p>
-                  <p class="bib-info">abstract = "Biases continue to be prevalent in modern text and media,
-                    especially subjective bias {--} a special type of bias that introduces improper attitudes or
-                    presents a statement with the presupposition of truth. To tackle the problem of detecting and
-                    further mitigating subjective bias, we introduce a manually annotated parallel corpus WIKIBIAS
-                    with more than 4,000 sentence pairs from Wikipedia edits. This corpus contains annotations
-                    towards both sentence-level bias types and token-level biased segments. We present systematic
-                    analyses of our dataset and results achieved by a set of state-of-the-art baselines in terms
-                    of
-                    three tasks: bias classification, tagging biased segments, and neutralizing biased text. We
-                    find
-                    that current models still struggle with detecting multi-span biases despite their reasonable
-                    performances, suggesting that our dataset can serve as a useful research benchmark. We also
-                    demonstrate that models trained on our dataset can generalize well to multiple domains such as
-                    news and political speeches.",</p>
-                  <p class="bib-info">}</p>
-                </div>
-                </ul>
-              </div>
-              <p></p>
-            </td>
-          </tr>
-
-          <tr class="publication-row" data-domains="discourse-factuality">
-            <td style="padding:20px;width:25%;vertical-align:middle">
-              <img src="images/neural_crf" alt="PontTuset" width="200" style="border-style: none">
-            </td>
-            <td width="100%" valign="middle">
-              <a href="https://aclanthology.org/2020.acl-main.709/">
-                <papertitle>Neural CRF model for sentence alignment in text simplification
-                </papertitle>
-              </a>
-              <br>
-              <a href="https://chaojiang06.github.io/">Chao Jiang</a>, <a href="https://mounicam.github.io/">Mounica
-                Maddela</a>, <a href="https://scholar.google.com/citations?user=rpOgHRMAAAAJ&hl=en">Wuwei Lan</a>,
-              <strong>Yang
-                Zhong</strong>, <a href="https://cocoxu.github.io/">Wei Xu</a>
-              <br>
-
-              <em>ACL</em>, 2020
-              <br>
-              <!-- <a href="https://arxiv.org/abs/2203.09679">arxiv</a> / -->
-              <!-- <a href="data/PontTusetTPAMI2017.bib">BibTeX</a> / -->
-              <a href="https://github.com/chaojiang06/wiki-auto">
-                code</a> /
-              <a href="https://chaojiang06.github.io/files/ACL2020_alignment_slide_v10.pdf">
-                slides</a> /
-              <button class="bibButton" id="bibButton5">
-                <bf>Show BibTeX</bf>
-              </button>
-              <script>
-                document.addEventListener("DOMContentLoaded", function () {
-                  var bibButton = document.getElementById("bibButton5");
-                  var bibliography = document.getElementById("bibliography5");
-
-                  bibButton.addEventListener("click", function () {
-                    if (bibliography.style.display === "none") {
-                      bibliography.style.display = "block";
-                      bibButton.innerHTML = "<bf>Hide BibTeX</bf>";
-                    } else {
-                      bibliography.style.display = "none";
-                      bibButton.innerHTML = "<bf>Show BibTeX</bf>";
-                    }
-                  });
-                });
-              </script>
-              <div id="bibliography5" style="display: none;">
-                <div class="bib-entry">
-                  <p class="bib-title">@inproceedings{jiang-etal-2020-neural,</p>
-                  <p class="bib-info">title = "Neural {CRF} Model for Sentence Alignment in Text Simplification",
-                  </p>
-                  <p class="bib-info">author = "Jiang, Chao and Maddela, Mounica and Lan, Wuwei and Zhong, Yang
-                    and
-                    Xu, Wei",</p>
-                  <p class="bib-info">booktitle = "Proceedings of the 58th Annual Meeting of the Association for
-                    Computational Linguistics",</p>
-                  <p class="bib-info">month = jul, year = "2020",</p>
-                  <p class="bib-info">address = "Online",</p>
-                  <p class="bib-info">publisher = "Association for Computational Linguistics",</p>
-                  <p class="bib-info">url = "<a
-                      href="https://aclanthology.org/2020.acl-main.709">https://aclanthology.org/2020.acl-main.709</a>",
-                  </p>
-                  <p class="bib-info">doi = "10.18653/v1/2020.acl-main.709",</p>
-                  <p class="bib-info">pages = "7943--7960",</p>
-                  <p class="bib-info">abstract = "The success of a text simplification system heavily depends on
-                    the
-                    quality and quantity of complex-simple sentence pairs in the training corpus, which are
-                    extracted by aligning sentences between parallel articles. To evaluate and improve sentence
-                    alignment quality, we create two manually annotated sentence-aligned datasets from two
-                    commonly
-                    used text simplification corpora, Newsela and Wikipedia. We propose a novel neural CRF
-                    alignment
-                    model which not only leverages the sequential nature of sentences in parallel documents but
-                    also
-                    utilizes a neural sentence pair model to capture semantic similarity. Experiments demonstrate
-                    that our proposed approach outperforms all the previous work on monolingual sentence alignment
-                    task by more than 5 points in F1. We apply our CRF aligner to construct two new text
-                    simplification datasets, Newsela-Auto and Wiki-Auto, which are much larger and of better
-                    quality
-                    compared to the existing datasets. A Transformer-based seq2seq model trained on our datasets
-                    establishes a new state-of-the-art for text simplification in both automatic and human
-                    evaluation.",</p>
-                  <p class="bib-info">}</p>
-                </div>
-
-                </ul>
-              </div>
-              <p></p>
-            </td>
-          </tr>
-
-          <tr class="publication-row" data-domains="discourse-factuality">
-            <td style="padding:20px;width:25%;vertical-align:middle">
-              <img src="images/2020_discourse.jpg" alt="PontTuset" width="200" style="border-style: none">
-            </td>
-            <td width="100%" valign="middle">
-              <a href="https://ojs.aaai.org/index.php/AAAI/article/view/6520">
-                <papertitle>Discourse level factors for sentence deletion in text simplification
-                </papertitle>
-              </a>
-              <br>
-              <strong>Yang
-                Zhong</strong>, <a href="https://chaojiang06.github.io/">Chao Jiang</a>,
-              <a href="https://cocoxu.github.io/">Wei Xu</a>, <a href="https://jessyli.com/">Junyi Jessy Li</a>
-              <br>
-
-              <em>AAAI (oral)</em>, 2020
-              <br>
-              <!-- <a href="https://arxiv.org/abs/2203.09679">arxiv</a> / -->
-              <!-- <a href="data/PontTusetTPAMI2017.bib">BibTeX</a> / -->
-              <a href="https://github.com/cs329yangzhong/Document-Simplification-Deletion">
-                code</a> /
-              <a href="data/aaai2020_discourse_poster.pdf">
-                poster</a> /
-              <a href="data/aaai2020_discourse_slides.pdf">
-                slides</a> /
-              <button class="bibButton" id="bibButton6">
-                <bf>Show BibTeX</bf>
-              </button>
-              <script>
-                document.addEventListener("DOMContentLoaded", function () {
-                  var bibButton = document.getElementById("bibButton6");
-                  var bibliography = document.getElementById("bibliography6");
-
-                  bibButton.addEventListener("click", function () {
-                    if (bibliography.style.display === "none") {
-                      bibliography.style.display = "block";
-                      bibButton.innerHTML = "<bf>Hide BibTeX</bf>";
-                    } else {
-                      bibliography.style.display = "none";
-                      bibButton.innerHTML = "<bf>Show BibTeX</bf>";
-                    }
-                  });
-                });
-              </script>
-              <div id="bibliography6" style="display: none;">
-                <div class="bib-entry">
-                  <p class="bib-title">@article{Zhong_Jiang_Xu_Li_2020,</p>
-                  <p class="bib-info">title = "Discourse Level Factors for Sentence Deletion in Text
-                    Simplification",</p>
-                  <p class="bib-info">volume = "34",</p>
-                  <p class="bib-info">url = "<a
-                      href="https://ojs.aaai.org/index.php/AAAI/article/view/6520">https://ojs.aaai.org/index.php/AAAI/article/view/6520</a>",
-                  </p>
-                  <p class="bib-info">DOI = "10.1609/aaai.v34i05.6520",</p>
-                  <p class="bib-info">abstractNote = "&lt;p&gt;This paper presents a data-driven study focusing on
-                    analyzing and predicting sentence deletion — a prevalent but understudied phenomenon in
-                    document
-                    simplification — on a large English text simplification corpus. We inspect various document
-                    and
-                    discourse factors associated with sentence deletion, using a new manually annotated sentence
-                    alignment corpus we collected. We reveal that professional editors utilize different
-                    strategies
-                    to meet readability standards of elementary and middle schools. To predict whether a sentence
-                    will be deleted during simplification to a certain level, we harness automatically aligned
-                    data
-                    to train a classification model. Evaluated on our manually annotated data, our best models
-                    reached F1 scores of 65.2 and 59.7 for this task at the levels of elementary and middle
-                    school,
-                    respectively. We find that discourse level factors contribute to the challenging task of
-                    predicting sentence deletion for simplification.&lt;/p&gt;",</p>
-                  <p class="bib-info">number = "05",</p>
-                  <p class="bib-info">journal = "Proceedings of the AAAI Conference on Artificial Intelligence",
-                  </p>
-                  <p class="bib-info">author = "Zhong, Yang and Jiang, Chao and Xu, Wei and Li, Junyi Jessy",</p>
-                  <p class="bib-info">year = "2020",</p>
-                  <p class="bib-info">month = "Apr.",</p>
-                  <p class="bib-info">pages = "9709-9716"</p>
-                  <p class="bib-info">}</p>
-                </div>
-
-                </ul>
-              </div>
-              <p></p>
-            </td>
-          </tr>
-
-          <tr class="publication-row" data-domains="discourse-factuality">
-            <td style="padding:20px;width:25%;vertical-align:middle">
-              <img src="images/specificity.jpg" alt="PontTuset" width="200" style="border-style: none">
-            </td>
-            <td width="100%" valign="middle">
-              <a href="https://ojs.aaai.org/index.php/AAAI/article/view/4605">
-                <papertitle>Predicting and analyzing language specificity in social media posts
-                </papertitle>
-              </a>
-              <br>
-              <a href="https://www.linkedin.com/in/yifan-gao-28508419a/">Yifan Gao</a>*, <strong>Yang
-                Zhong</strong>*,
-              <a href="https://www.preotiuc.ro/">Daniel Preoțiuc-Pietro</a>, <a href="https://jessyli.com/">Junyi
-                Jessy
-                Li</a>
-              <br>
-              <strong>* indicates
-                equal first authorship</strong>
-              <br>
-              <em>AAAI</em>, 2019
-              <br>
-              <!-- <a href="https://arxiv.org/abs/2203.09679">arxiv</a> / -->
-              <!-- <a href="data/PontTusetTPAMI2017.bib">BibTeX</a> / -->
-              <a href="https://github.com/cs329yangzhong/specificityTwitter">
-                code</a> /
-              <a href="data/specificity_slides.pdf">
-                slides</a> /
-              <button class="bibButton" id="bibButton7">
-                <bf>Show BibTeX</bf>
-              </button>
-              <script>
-                document.addEventListener("DOMContentLoaded", function () {
-                  var bibButton = document.getElementById("bibButton7");
-                  var bibliography = document.getElementById("bibliography7");
-
-                  bibButton.addEventListener("click", function () {
-                    if (bibliography.style.display === "none") {
-                      bibliography.style.display = "block";
-                      bibButton.innerHTML = "<bf>Hide BibTeX</bf>";
-                    } else {
-                      bibliography.style.display = "none";
-                      bibButton.innerHTML = "<bf>Show BibTeX</bf>";
-                    }
-                  });
-                });
-              </script>
-              <div id="bibliography7" style="display: none;">
-                <div class="bib-entry">
-                  <p class="bib-title">@article{Gao_Zhong_Preoţiuc-Pietro_Li_2019,</p>
-                  <p class="bib-info">title = "Predicting and Analyzing Language Specificity in Social Media
-                    Posts",
-                  </p>
-                  <p class="bib-info">volume = "33",</p>
-                  <p class="bib-info">url = "<a
-                      href="https://ojs.aaai.org/index.php/AAAI/article/view/4605">https://ojs.aaai.org/index.php/AAAI/article/view/4605</a>",
-                  </p>
-                  <p class="bib-info">DOI = "10.1609/aaai.v33i01.33016415",</p>
-                  <p class="bib-info">abstractNote = "&lt;p&gt;In computational linguistics, specificity
-                    quantifies
-                    how much detail is engaged in text. It is an important characteristic of speaker intention and
-                    language style, and is useful in NLP applications such as summarization and argumentation
-                    mining. Yet to date, expert-annotated data for sentence-level specificity are scarce and
-                    confined to the news genre. In addition, systems that predict sentence specificity are
-                    classifiers trained to produce binary labels (general or specific).&lt;/p&gt;&lt;p&gt;We
-                    collect
-                    a dataset of over 7,000 tweets annotated with specificity on a fine-grained scale. Using this
-                    dataset, we train a supervised regression model that accurately estimates specificity in
-                    social
-                    media posts, reaching a mean absolute error of 0.3578 (for ratings on a scale of 1-5) and 0.73
-                    Pearson correlation, significantly improving over baselines and previous sentence specificity
-                    prediction systems. We also present the first large-scale study revealing the social, temporal
-                    and mental health factors underlying language specificity on social media.&lt;/p&gt;",</p>
-                  <p class="bib-info">number = "01",</p>
-                  <p class="bib-info">journal = "Proceedings of the AAAI Conference on Artificial Intelligence",
-                  </p>
-                  <p class="bib-info">author = "Gao, Yifan and Zhong, Yang and Preoţiuc-Pietro, Daniel and Li,
-                    Junyi
-                    Jessy",</p>
-                  <p class="bib-info">year = "2019",</p>
-                  <p class="bib-info">month = "Jul.",</p>
-                  <p class="bib-info">pages = "6415-6422"</p>
-                  <p class="bib-info">}</p>
-                </div>
-
-              </div>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-
-    <section class="section footer-grid">
-      <div id="Service" class="info-card">
-        <heading>Service</heading>
-        <p>Reviewer for ACL ARR (2022-present), EMNLP 2023, ACL 2023, ACL 2022, AAAI 2021, AAAI 2020, and
-          Transactions on Information Systems.</p>
-      </div>
-      <div id="Miscs" class="info-card">
-        <heading>Miscs</heading>
-        <p>I enjoy photography, hiking, traveling, and cooking.</p>
-      </div>
-      <div id="Contact" class="info-card">
-        <heading>Contact</heading>
-        <p>Yang Zhong, he/him/his</p>
-        <p><a class="contact-link" href="">yaz118[@]pitt[dot]edu</a></p>
-      </div>
+      </details>
     </section>
 
-    <footer class="site-footer">
-      <p class="footer-note">Based on this website's <a href="https://github.com/jonbarron/jonbarron_website">source
-          code</a>.</p>
-      <p class="footer-visitor">
-        <a href="https://mapmyvisitors.com/web/1bvf0" title="Visit tracker">
-          <img src="https://mapmyvisitors.com/map.png?d=9rSlfX_o5Qdj6LaPbIVZNUw3q0Be84_0hyT5Fihv3Z4&amp;cl=ffffff"
-            alt="Visitor map" class="visitor-map">
-        </a>
-      </p>
-    </footer>
+    <section id="Publications">
+      <h2>Publications</h2>
+      <div class="filters" role="group" aria-label="Filter publications" hidden>
+        <button data-filter="all" aria-pressed="true">All papers</button>
+        <button data-filter="selected" aria-pressed="false">Selected</button>
+        <button data-filter="discourse-factuality" aria-pressed="false">Discourse &amp; Factuality</button>
+        <button data-filter="ai-education" aria-pressed="false">AI + Education</button>
+        <button data-filter="multimodal-understanding" aria-pressed="false">Multimodal Understanding</button>
+        <button data-filter="ai-law" aria-pressed="false">AI + Law</button>
+      </div>
+
+      <!-- Keep papers in descending year order. Set data-featured="true" to include a paper in Selected. -->
+      <section class="year">
+        <h3>2026</h3>
+
+        <article data-domains="discourse-factuality" data-featured="true">
+          <a class="figure" href="images/describe.png" aria-label="Enlarge figure for DeScribe: Discourse-Driven Extraction and Structuring of Claim Verification for Better Faithfulness Evaluation">
+            <img loading="lazy" src="images/describe.png" alt="">
+          </a>
+          <div class="citation">
+            <h4><a href="https://aclanthology.org/2026.findings-aacl.141/">DeScribe: Discourse-Driven Extraction and Structuring of Claim Verification for Better Faithfulness Evaluation</a></h4>
+            <p class="authors"><strong>Yang Zhong</strong>, <a href="https://janetlauyeung.github.io/">Yang Janet Liu</a>, <a href="https://people.cs.pitt.edu/~litman/">Diane Litman</a></p>
+            <p class="venue"><em>Findings of IJCNLP-AACL</em>, 2026</p>
+            <div class="resources">
+              <a href="https://aclanthology.org/2026.findings-aacl.141/">paper</a>
+              <details>
+                <summary>BibTeX</summary>
+                <pre>@inproceedings{zhong-etal-2026-describe,
+  title = "{D}e{S}cribe: Discourse-Driven Extraction and Structuring of Claim Verification for Better Faithfulness Evaluation",
+  author = "Zhong, Yang and Liu, Yang Janet and Litman, Diane",
+  editor = "Zhang, Yue and Xu, Ruifeng and Purwarianti, Ayu and Rong, Tong and Suzuki, Jun",
+  booktitle = "Findings of the {A}ssociation for {C}omputational Linguistics: {IJCNLP}-{AACL} 2026",
+  month = nov, year = "2026",
+  address = "Hengqin, China",
+  publisher = "Association for Computational Linguistics",
+  url = "https://aclanthology.org/2026.findings-aacl.141/",
+  doi = "10.18653/2026.findings-aacl.141",
+  pages = "2737--2771",
+  isbn = "979-8-89176-444-6"
+}</pre>
+              </details>
+            </div>
+            <p class="takeaway">DeScribe checks individual claims and the links between them, catching errors that emerge only when sentences are read together.</p>
+          </div>
+        </article>
+
+        <article data-domains="discourse-factuality" data-featured="true">
+          <a class="figure" href="images/faithfulness-audit.png" aria-label="Enlarge figure for Revisiting Faithfulness Annotations for Long-form Summaries">
+            <img loading="lazy" src="images/faithfulness-audit.png" alt="">
+          </a>
+          <div class="citation">
+            <h4><a href="https://aclanthology.org/2026.law-main.12/">Revisiting Faithfulness Annotations for Long-form Summaries</a></h4>
+            <p class="authors"><strong>Yang Zhong</strong>, <a href="https://janetlauyeung.github.io/">Yang Janet Liu*</a>, <a href="https://people.cs.pitt.edu/~litman/">Diane Litman*</a> <small>* Equal senior contribution</small></p>
+            <p class="venue"><em>Linguistic Annotation Workshop (LAW)</em>, 2026</p>
+            <div class="resources">
+              <a href="https://aclanthology.org/2026.law-main.12/">paper</a>
+              <details>
+                <summary>BibTeX</summary>
+                <pre>@inproceedings{zhong-etal-2026-revisiting,
+  title = "Revisiting Faithfulness Annotations for Long-form Summaries",
+  author = "Zhong, Yang and Liu, Yang Janet and Litman, Diane",
+  editor = "Liu, Yang Janet and Gessler, Luke",
+  booktitle = "Proceedings of the 20th Linguistic Annotation Workshop (LAW XX)",
+  month = jul, year = "2026",
+  address = "San Diego, California, USA",
+  publisher = "Association for Computational Linguistics",
+  url = "https://aclanthology.org/2026.law-main.12/",
+  doi = "10.18653/v1/2026.law-main.12",
+  pages = "158--172",
+}</pre>
+              </details>
+            </div>
+            <p class="takeaway">Across three benchmarks, we found that 3.4% to 5.4% of sentence labels needed revision. Correcting them changed how systems ranked.</p>
+          </div>
+        </article>
+
+        <article data-domains="ai-education">
+          <div class="citation">
+            <h4><a href="https://onlinelibrary.wiley.com/doi/abs/10.1111/emip.70013">AI-Generated Essays: Characteristics and Implications on Automated Scoring and Academic Integrity</a></h4>
+            <p class="authors"><strong>Yang Zhong</strong>, Jiangang Hao, Michael Fauss, Chen Li, Yuan Wang</p>
+            <p class="venue"><em>Educational Measurement: Issues and Practice</em>, 2026</p>
+            <div class="resources">
+              <a href="https://onlinelibrary.wiley.com/doi/abs/10.1111/emip.70013">paper</a>
+              <details>
+                <summary>BibTeX</summary>
+                <pre>@article{zhong-etal-2026-ai-generated,
+  title = "AI-Generated Essays: Characteristics and Implications on Automated Scoring and Academic Integrity",
+  author = "Zhong, Yang and Hao, Jiangang and Fauss, Michael and Li, Chen and Wang, Yuan",
+  journal = "Educational Measurement: Issues and Practice",
+  volume = "45",
+  number = "1",
+  month = mar, year = "2026",
+  pages = "e70013",
+  url = "https://onlinelibrary.wiley.com/doi/abs/10.1111/emip.70013",
+  doi = "10.1111/emip.70013",
+}</pre>
+              </details>
+            </div>
+          </div>
+        </article>
+
+      </section>
+
+      <section class="year">
+        <h3>2025</h3>
+
+        <article data-domains="ai-education" data-featured="true">
+          <a class="figure" href="images/reflectasp.png" aria-label="Enlarge figure for From Information to Insight: Leveraging LLMs for Open Aspect-Based Educational Summarization">
+            <img loading="lazy" src="images/reflectasp.png" alt="">
+          </a>
+          <div class="citation">
+            <h4><a href="https://aclanthology.org/2025.acl-long.95/">From Information to Insight: Leveraging LLMs for Open Aspect-Based Educational Summarization</a></h4>
+            <p class="authors"><strong>Yang Zhong</strong>, <a href="https://people.cs.pitt.edu/~litman/">Diane Litman</a></p>
+            <p class="venue"><em>ACL</em>, 2025</p>
+            <div class="resources">
+              <a href="https://aclanthology.org/2025.acl-long.95/">paper</a>
+              <a href="https://github.com/cs329yangzhong/ReflectASP">code</a>
+              <details>
+                <summary>BibTeX</summary>
+                <pre>@inproceedings{zhong-litman-2025-information,
+  title = "From Information to Insight: Leveraging {LLM}s for Open Aspect-Based Educational Summarization",
+  author = "Zhong, Yang and Litman, Diane",
+  editor = "Che, Wanxiang and Nabende, Joyce and Shutova, Ekaterina and Pilehvar, Mohammad Taher",
+  booktitle = "Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+  month = jul, year = "2025",
+  address = "Vienna, Austria",
+  publisher = "Association for Computational Linguistics",
+  url = "https://aclanthology.org/2025.acl-long.95/",
+  doi = "10.18653/v1/2025.acl-long.95",
+  pages = "1914--1947",
+}</pre>
+              </details>
+            </div>
+            <p class="takeaway">ReflectASP groups students’ comments by topic so instructors can see which parts of a lecture students found confusing.</p>
+          </div>
+        </article>
+
+        <article data-domains="discourse-factuality" data-featured="true">
+          <a class="figure" href="images/factuality-scores.png" aria-label="Enlarge figure for A Tale of Evaluating Factual Consistency: Case Study on Long Document Summarization Evaluation">
+            <img loading="lazy" src="images/factuality-scores.png" alt="">
+          </a>
+          <div class="citation">
+            <h4><a href="https://aclanthology.org/2025.findings-acl.648/">A Tale of Evaluating Factual Consistency: Case Study on Long Document Summarization Evaluation</a></h4>
+            <p class="authors"><strong>Yang Zhong</strong>, <a href="https://people.cs.pitt.edu/~litman/">Diane Litman</a></p>
+            <p class="venue"><em>Findings of ACL</em>, 2025</p>
+            <div class="resources">
+              <a href="https://aclanthology.org/2025.findings-acl.648/">paper</a>
+              <details>
+                <summary>BibTeX</summary>
+                <pre>@inproceedings{zhong-litman-2025-tale,
+  title = "A Tale of Evaluating Factual Consistency: Case Study on Long Document Summarization Evaluation",
+  author = "Zhong, Yang and Litman, Diane",
+  editor = "Che, Wanxiang and Nabende, Joyce and Shutova, Ekaterina and Pilehvar, Mohammad Taher",
+  booktitle = "Findings of the Association for Computational Linguistics: ACL 2025",
+  month = jul, year = "2025",
+  address = "Vienna, Austria",
+  publisher = "Association for Computational Linguistics",
+  url = "https://aclanthology.org/2025.findings-acl.648/",
+  doi = "10.18653/v1/2025.findings-acl.648",
+  pages = "12511--12532",
+}</pre>
+              </details>
+            </div>
+            <p class="takeaway">Across four datasets, continuous scores gave a clearer picture of factual consistency than a single yes-or-no judgment.</p>
+          </div>
+        </article>
+
+        <article data-domains="ai-education">
+          <div class="citation">
+            <h4><a href="https://www.tandfonline.com/doi/abs/10.1080/15582159.2025.2510599">Changing Value Dimensions in Higher Education? Evidence from Faculty Job Postings in Education, Business, and the Social Sciences</a></h4>
+            <p class="authors">Sean Kelly, <strong>Yang Zhong</strong>, Gizem Guner, Cagla Celik, <a href="https://people.cs.pitt.edu/~litman/">Diane Litman</a></p>
+            <p class="venue"><em>Journal of School Choice</em>, 2025</p>
+            <div class="resources">
+              <a href="https://www.tandfonline.com/doi/abs/10.1080/15582159.2025.2510599">paper</a>
+              <details>
+                <summary>BibTeX</summary>
+                <pre>@article{kelly-etal-2025-changing,
+  title = "Changing Value Dimensions in Higher Education? Evidence from Faculty Job Postings in Education, Business, and the Social Sciences",
+  author = "Kelly, Sean and Zhong, Yang and Guner, Gizem and Celik, Cagla and Litman, Diane",
+  journal = "Journal of School Choice",
+  volume = "19",
+  number = "4",
+  month = jun, year = "2025",
+  pages = "667--685",
+  url = "https://www.tandfonline.com/doi/abs/10.1080/15582159.2025.2510599",
+  doi = "10.1080/15582159.2025.2510599",
+}</pre>
+              </details>
+            </div>
+          </div>
+        </article>
+
+        <article data-domains="discourse-factuality" data-featured="true">
+          <a class="figure" href="images/naacl2025.jpg" aria-label="Enlarge figure for Discourse-Driven Evaluation: Unveiling Factual Inconsistency in Long Document Summarization">
+            <img loading="lazy" src="images/naacl2025.jpg" alt="">
+          </a>
+          <div class="citation">
+            <h4><a href="https://aclanthology.org/2025.naacl-long.103/">Discourse-Driven Evaluation: Unveiling Factual Inconsistency in Long Document Summarization</a></h4>
+            <p class="authors"><strong>Yang Zhong</strong>, <a href="https://people.cs.pitt.edu/~litman/">Diane Litman</a></p>
+            <p class="venue"><em>NAACL</em> (oral), 2025</p>
+            <div class="resources">
+              <a href="https://aclanthology.org/2025.naacl-long.103/">paper</a>
+              <a href="https://github.com/cs329yangzhong/discourse-driven-summary-factuality-evaluation">code</a>
+              <a href="data/slides/NAACL_slide_final.pdf">slides</a>
+              <details>
+                <summary>BibTeX</summary>
+                <pre>@inproceedings{zhong-litman-2025-discourse,
+  title = "Discourse-Driven Evaluation: Unveiling Factual Inconsistency in Long Document Summarization",
+  author = "Zhong, Yang and Litman, Diane",
+  editor = "Chiruzzo, Luis and Ritter, Alan and Wang, Lu",
+  booktitle = "Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers)",
+  month = apr, year = "2025",
+  address = "Albuquerque, New Mexico",
+  publisher = "Association for Computational Linguistics",
+  url = "https://aclanthology.org/2025.naacl-long.103/",
+  doi = "10.18653/v1/2025.naacl-long.103",
+  pages = "2050--2073",
+}</pre>
+              </details>
+            </div>
+            <p class="takeaway">Complex sentences contain more factual errors. We use discourse structure to decide which passages to check and how to combine sentence scores.</p>
+          </div>
+        </article>
+
+        <article data-domains="multimodal-understanding" data-featured="true">
+          <a class="figure" href="images/2025sign.jpg" aria-label="Enlarge figure for How to Align Multiple Signed Language Corpora for Better Sign-to-Sign Translations?">
+            <img loading="lazy" src="images/2025sign.jpg" alt="">
+          </a>
+          <div class="citation">
+            <h4><a href="https://aclanthology.org/2025.naacl-long.202/">How to Align Multiple Signed Language Corpora for Better Sign-to-Sign Translations?</a></h4>
+            <p class="authors"><a href="https://merterm.github.io/">Mert Inan</a>, <strong>Yang Zhong</strong>, Vidya Ganesh, <a href="https://www.malihealikhani.com/">Malihe Alikhani</a></p>
+            <p class="venue"><em>NAACL</em>, 2025</p>
+            <div class="resources">
+              <a href="https://aclanthology.org/2025.naacl-long.202/">paper</a>
+              <a href="https://github.com/Merterm/sign2sign">code</a>
+              <details>
+                <summary>BibTeX</summary>
+                <pre>@inproceedings{inan-etal-2025-align,
+  title = "How to Align Multiple Signed Language Corpora for Better Sign-to-Sign Translations?",
+  author = "Inan, Mert and Zhong, Yang and Ganesh, Vidya and Alikhani, Malihe",
+  editor = "Chiruzzo, Luis and Ritter, Alan and Wang, Lu",
+  booktitle = "Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers)",
+  month = apr, year = "2025",
+  address = "Albuquerque, New Mexico",
+  publisher = "Association for Computational Linguistics",
+  url = "https://aclanthology.org/2025.naacl-long.202/",
+  doi = "10.18653/v1/2025.naacl-long.202",
+  pages = "4003--4016",
+}</pre>
+              </details>
+            </div>
+            <p class="takeaway">We aligned examples across American, Chinese, and German Sign Languages to train models that translate between them.</p>
+          </div>
+        </article>
+
+      </section>
+
+      <section class="year">
+        <h3>2024</h3>
+
+        <article data-domains="multimodal-understanding">
+          <a class="figure" href="images/meme.jpg" aria-label="Enlarge figure for Multimodal Understanding of Memes with Fair Explanations">
+            <img loading="lazy" src="images/meme.jpg" alt="">
+          </a>
+          <div class="citation">
+            <h4><a href="https://openaccess.thecvf.com/content/CVPR2024W/MULA/html/Zhong_Multimodal_Understanding_of_Memes_with_Fair_Explanations_CVPRW_2024_paper.html">Multimodal Understanding of Memes with Fair Explanations</a></h4>
+            <p class="authors"><strong>Yang Zhong</strong>, <a href="https://bhimanbaghel.github.io/">Bhiman Kumar Baghel</a></p>
+            <p class="venue"><em>Multimodal Learning and Applications Workshop at CVPR</em>, 2024</p>
+            <div class="resources">
+              <a href="https://openaccess.thecvf.com/content/CVPR2024W/MULA/html/Zhong_Multimodal_Understanding_of_Memes_with_Fair_Explanations_CVPRW_2024_paper.html">paper</a>
+              <a href="https://github.com/bhimanbaghel/FiME">code</a>
+              <a href="data/MULA%20Presenattion.pdf">slides</a>
+              <a href="https://www.youtube.com/watch?v=QneZ9v0THrI">video</a>
+              <details>
+                <summary>BibTeX</summary>
+                <pre>@InProceedings{Zhong_2024_CVPR,
+  author = "Zhong, Yang and Baghel, Bhiman Kumar",
+  title = "Multimodal Understanding of Memes with Fair Explanations",
+  booktitle = "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshops",
+  month = {June},
+  year = {2024},
+  pages = "2007-2017",
+}</pre>
+              </details>
+            </div>
+          </div>
+        </article>
+
+        <article data-domains="ai-education">
+          <a class="figure" href="images/reflectsumm.jpg" aria-label="Enlarge figure for ReflectSumm: A Benchmark for Course Reflection Summarization">
+            <img loading="lazy" src="images/reflectsumm.jpg" alt="">
+          </a>
+          <div class="citation">
+            <h4><a href="https://aclanthology.org/2024.lrec-main.1207/">ReflectSumm: A Benchmark for Course Reflection Summarization</a></h4>
+            <p class="authors"><strong>Yang Zhong*</strong>, <a href="https://engsalem.github.io/">Mohamed Elaraby*</a>, <a href="https://people.cs.pitt.edu/~litman/">Diane Litman</a>, <a href="https://scholar.google.com/citations?user=ZKSN8A4AAAAJ&amp;hl=en">Ahmed Ashraf Butt</a>, <a href="http://www.muhsin.me/?_ga=2.29551359.1343014307.1711922144-1174339260.1709791414">Muhsin Menekse</a> <small>* Equal contribution</small></p>
+            <p class="venue"><em>LREC-COLING</em>, 2024</p>
+            <div class="resources">
+              <a href="https://aclanthology.org/2024.lrec-main.1207/">paper</a>
+              <a href="https://arxiv.org/abs/2403.19012">arXiv</a>
+              <a href="https://github.com/EngSalem/ReflectSUMM">code</a>
+              <a href="data/reflectsumm-lrec-coling.pdf">slides</a>
+              <a href="https://drive.google.com/file/d/1mE9B-9ppgVXixOvjZsEIFpBVz3ZTwU1G/view?usp=sharing">video</a>
+              <details>
+                <summary>BibTeX</summary>
+                <pre>@inproceedings{elaraby-etal-2024-reflectsumm,
+  title = "ReflectSumm: A Benchmark for Course Reflection Summarization",
+  author = "Zhong, Yang and Elaraby, Mohamed and Litman, Diane and Butt, Ahmed Ashraf and Menekse, Muhsin",
+  editor = "Calzolari, Nicoletta and Kan, Min-Yen and Hoste, Veronique and Lenci, Alessandro and Sakti, Sakriani and Xue, Nianwen",
+  booktitle = "Proceedings of the 2024 Joint International Conference on Computational Linguistics, Language Resources and Evaluation (LREC-COLING 2024)",
+  month = may, year = "2024",
+  address = "Torino, Italia",
+  publisher = "ELRA and ICCL",
+  url = "https://aclanthology.org/2024.lrec-main.1207",
+  pages = "13819--13846",
+  abstract = "This paper introduces ReflectSumm, a novel summarization dataset specifically designed for summarizing students' reflective writing. The goal of ReflectSumm is to facilitate developing and evaluating novel summarization techniques tailored to real-world scenarios with little training data, with potential implications in the opinion summarization domain in general and the educational domain in particular. The dataset encompasses a diverse range of summarization tasks and includes comprehensive metadata, enabling the exploration of various research questions and supporting different applications. To showcase its utility, we conducted extensive evaluations using multiple state-of-the-art baselines. The results provide benchmarks for facilitating further research in this area.",
+}</pre>
+              </details>
+            </div>
+          </div>
+        </article>
+
+      </section>
+
+      <section class="year">
+        <h3>2023</h3>
+
+        <article data-domains="multimodal-understanding">
+          <a class="figure" href="images/imageArg.jpg" aria-label="Enlarge figure for Overview of ImageArg-2023: The First Shared Task in Multimodal Argument Mining">
+            <img loading="lazy" src="images/imageArg.jpg" alt="">
+          </a>
+          <div class="citation">
+            <h4><a href="https://aclanthology.org/2023.argmining-1.12/">Overview of ImageArg-2023: The First Shared Task in Multimodal Argument Mining</a></h4>
+            <p class="authors"><a href="https://people.cs.pitt.edu/~zhexiong/">Zhexiong Liu</a>, <a href="https://engsalem.github.io/">Mohamed Elaraby*</a>, <strong>Yang Zhong*</strong>, <a href="https://people.cs.pitt.edu/~litman/">Diane Litman</a> <small>* Equal contribution</small></p>
+            <p class="venue"><em>10th Workshop on Argument Mining at EMNLP</em>, 2023</p>
+            <div class="resources">
+              <a href="https://aclanthology.org/2023.argmining-1.12/">paper</a>
+              <a href="https://arxiv.org/abs/2310.12172">arXiv</a>
+              <a href="https://imagearg.github.io/">code</a>
+              <details>
+                <summary>BibTeX</summary>
+                <pre>@inproceedings{liu-etal-2023-overview,
+  title = "Overview of {I}mage{A}rg-2023: The First Shared Task in Multimodal Argument Mining",
+  author = "Liu, Zhexiong and Elaraby, Mohamed and Zhong, Yang and Litman, Diane",
+  editor = "Alshomary, Milad and Chen, Chung-Chi and Muresan, Smaranda and Park, Joonsuk and Romberg, Julia",
+  booktitle = "Proceedings of the 10th Workshop on Argument Mining",
+  month = dec, year = "2023",
+  address = "Singapore",
+  publisher = "Association for Computational Linguistics",
+  url = "https://aclanthology.org/2023.argmining-1.12",
+  doi = "10.18653/v1/2023.argmining-1.12",
+  pages = "120--132",
+  abstract = "This paper presents an overview of the ImageArg shared task, the first multimodal Argument Mining shared task co-located with the 10th Workshop on Argument Mining at EMNLP 2023. The shared task comprises two classification subtasks - (1) Subtask-A: Argument Stance Classification; (2) Subtask-B: Image Persuasiveness Classification. The former determines the stance of a tweet containing an image and a piece of text toward a controversial topic (e.g., gun control and abortion). The latter determines whether the image makes the tweet text more persuasive. The shared task received 31 submissions for Subtask-A and 21 submissions for Subtask-B from 9 different teams across 6 countries. The top submission in Subtask-A achieved an F1-score of 0.8647 while the best submission in Subtask-B achieved an F1-score of 0.5561.",
+}</pre>
+              </details>
+            </div>
+          </div>
+        </article>
+
+        <article data-domains="ai-law">
+          <a class="figure" href="images/aacl2023_strong.jpg" aria-label="Enlarge figure for STRONG -- Structure Controllable Legal Opinion Summary Generation">
+            <img loading="lazy" src="images/aacl2023_strong.jpg" alt="">
+          </a>
+          <div class="citation">
+            <h4><a href="https://aclanthology.org/2023.findings-ijcnlp.37/">STRONG -- Structure Controllable Legal Opinion Summary Generation</a></h4>
+            <p class="authors"><strong>Yang Zhong</strong>, <a href="https://people.cs.pitt.edu/~litman/">Diane Litman</a></p>
+            <p class="venue"><em>Findings of IJCNLP-AACL</em>, 2023</p>
+            <div class="resources">
+              <a href="https://aclanthology.org/2023.findings-ijcnlp.37/">paper</a>
+              <a href="https://arxiv.org/abs/2309.17280">arXiv</a>
+              <a href="https://github.com/cs329yangzhong/STRONG">code</a>
+              <a href="data/slides/AACL-STRONG_slides%20[Autosaved].pptx.pdf">slides</a>
+              <details>
+                <summary>BibTeX</summary>
+                <pre>@inproceedings{zhong-litman-2023-strong,
+  title = "{STRONG} {--} Structure Controllable Legal Opinion Summary Generation",
+  author = "Zhong, Yang and Litman, Diane",
+  editor = "Park, Jong C. and Arase, Yuki and Hu, Baotian and Lu, Wei and Wijaya, Derry and Purwarianti, Ayu and Krisnadhi, Adila Alfa",
+  booktitle = "Findings of the Association for Computational Linguistics: IJCNLP-AACL 2023 (Findings)",
+  month = nov, year = "2023",
+  address = "Nusa Dua, Bali",
+  publisher = "Association for Computational Linguistics",
+  url = "https://aclanthology.org/2023.findings-ijcnlp.37",
+  pages = "431--448",
+}</pre>
+              </details>
+            </div>
+          </div>
+        </article>
+
+        <article data-domains="ai-law">
+          <a class="figure" href="images/acl2023_argument.jpg" aria-label="Enlarge figure for Towards Argument-Aware Abstractive Summarization of Long Legal Opinions with Summary Reranking">
+            <img loading="lazy" src="images/acl2023_argument.jpg" alt="">
+          </a>
+          <div class="citation">
+            <h4><a href="https://aclanthology.org/2023.findings-acl.481/">Towards Argument-Aware Abstractive Summarization of Long Legal Opinions with Summary Reranking</a></h4>
+            <p class="authors"><a href="https://engsalem.github.io/">Mohamed Elaraby</a>, <strong>Yang Zhong</strong>, <a href="https://people.cs.pitt.edu/~litman/">Diane Litman</a></p>
+            <p class="venue"><em>Findings of ACL</em>, 2023</p>
+            <div class="resources">
+              <a href="https://aclanthology.org/2023.findings-acl.481/">paper</a>
+              <a href="https://arxiv.org/pdf/2306.00672.pdf">arXiv</a>
+              <a href="https://github.com/EngSalem/legalSummReranking">code</a>
+              <a href="data/acl2023_reranking_poster.pdf">poster</a>
+              <details>
+                <summary>BibTeX</summary>
+                <pre>@inproceedings{elaraby-etal-2023-towards,
+  title = "Towards Argument-Aware Abstractive Summarization of Long Legal Opinions with Summary Reranking",
+  author = "Elaraby, Mohamed and Zhong, Yang and Litman, Diane",
+  booktitle = "Findings of the Association for Computational Linguistics: ACL 2023",
+  month = jul, year = "2023", address = "Toronto, Canada",
+  publisher = "Association for Computational Linguistics",
+  url = "https://aclanthology.org/2023.findings-acl.481",
+  doi = "10.18653/v1/2023.findings-acl.481",
+  pages = "7601--7612",
+  abstract = "We propose a simple approach for the abstractive summarization of long legal opinions that takes into account the argument structure of the document. Legal opinions often contain complex and nuanced argumentation, making it challenging to generate a concise summary that accurately captures the main points of the legal opinion. Our approach involves using argument role information to generate multiple candidate summaries, then reranking these candidates based on alignment with the document{'}s argument structure. We demonstrate the effectiveness of our approach on a dataset of long legal opinions and show that it outperforms several strong baselines.",
+}</pre>
+              </details>
+            </div>
+          </div>
+        </article>
+
+      </section>
+
+      <section class="year">
+        <h3>2022</h3>
+
+        <article data-domains="ai-law">
+          <a class="figure" href="images/legal_structure.jpg" aria-label="Enlarge figure for Computing and Exploiting Document Structure to Improve Unsupervised Extractive Summarization of Legal Case Decisions">
+            <img loading="lazy" src="images/legal_structure.jpg" alt="">
+          </a>
+          <div class="citation">
+            <h4><a href="https://aclanthology.org/2022.nllp-1.30/">Computing and Exploiting Document Structure to Improve Unsupervised Extractive Summarization of Legal Case Decisions</a></h4>
+            <p class="authors"><strong>Yang Zhong</strong>, <a href="https://people.cs.pitt.edu/~litman/">Diane Litman</a></p>
+            <p class="venue"><em>Natural Legal Language Processing Workshop at EMNLP</em>, 2022</p>
+            <div class="resources">
+              <a href="https://aclanthology.org/2022.nllp-1.30/">paper</a>
+              <a href="https://arxiv.org/abs/2211.03229">arXiv</a>
+              <a href="https://aclanthology.org/2022.nllp-1.30.mp4">video</a>
+              <a href="https://github.com/cs329yangzhong/DocumentStructureLegalSum">code</a>
+              <details>
+                <summary>BibTeX</summary>
+                <pre>@inproceedings{zhong-litman-2022-computing,
+  title = "Computing and Exploiting Document Structure to Improve Unsupervised Extractive Summarization of Legal Case Decisions",
+  author = "Zhong, Yang and Litman, Diane",
+  booktitle = "Proceedings of the Natural Legal Language Processing Workshop 2022",
+  month = dec, year = "2022",
+  address = "Abu Dhabi, United Arab Emirates (Hybrid)",
+  publisher = "Association for Computational Linguistics",
+  url = "https://aclanthology.org/2022.nllp-1.30",
+  doi = "10.18653/v1/2022.nllp-1.30",
+  pages = "322--337",
+  abstract = "Though many algorithms can be used to automatically summarize legal case decisions, most fail to incorporate domain knowledge about how important sentences in a legal decision relate to a representation of its document structure. For example, analysis of a legal case sum- marization dataset demonstrates that sentences serving different types of argumentative roles in the decision appear in different sections of the document. In this work, we propose an unsupervised graph-based ranking model that uses a reweighting algorithm to exploit properties of the document structure of legal case decisions. We also explore the impact of using different methods to compute the document structure. Results on the Canadian Legal Case Law dataset show that our proposed method outperforms several strong baselines.",
+}</pre>
+              </details>
+            </div>
+          </div>
+        </article>
+
+        <article data-domains="multimodal-understanding">
+          <a class="figure" href="images/sign_intensification.jpg" aria-label="Enlarge figure for Modeling Intensification for Sign Language Generation: A Computational Approach">
+            <img loading="lazy" src="images/sign_intensification.jpg" alt="">
+          </a>
+          <div class="citation">
+            <h4><a href="https://aclanthology.org/2022.findings-acl.228/">Modeling Intensification for Sign Language Generation: A Computational Approach</a></h4>
+            <p class="authors"><a href="http://merterm.github.io/">Mert Inan*</a>, <a href="https://sabithsn.github.io/">Sabit Hassan*</a>, <strong>Yang Zhong*</strong>, <a href="https://vl2.gallaudet.edu/people/lorna-quandt">Lorna Quandt</a>, <a href="https://www.malihealikhani.com/">Malihe Alikhani</a> <small>* Equal first authorship</small></p>
+            <p class="venue"><em>Findings of ACL</em>, 2022</p>
+            <div class="resources">
+              <a href="https://aclanthology.org/2022.findings-acl.228/">paper</a>
+              <a href="https://arxiv.org/abs/2203.09679">arXiv</a>
+              <a href="https://github.com/merterm/modeling-intensification-for-slg">code</a>
+              <a href="https://aclanthology.org/2022.findings-acl.228.mp4">video</a>
+              <details>
+                <summary>BibTeX</summary>
+                <pre>@inproceedings{inan-etal-2022-modeling,
+  title = "Modeling Intensification for Sign Language Generation: A Computational Approach",
+  author = "Inan, Mert and Zhong, Yang and Hassan, Sabit and Quandt, Lorna and Alikhani, Malihe",
+  booktitle = "Findings of the Association for Computational Linguistics: ACL 2022",
+  month = may, year = "2022",
+  address = "Dublin, Ireland",
+  publisher = "Association for Computational Linguistics",
+  url = "https://aclanthology.org/2022.findings-acl.228",
+  doi = "10.18653/v1/2022.findings-acl.228",
+  pages = "2897--2911",
+  abstract = "End-to-end sign language generation models do not accurately represent the prosody in sign language. A lack of temporal and spatial variations leads to poor-quality generated presentations that confuse human interpreters. In this paper, we aim to improve the prosody in generated sign languages by modeling intensification in a data-driven manner. We present different strategies grounded in linguistics of sign language that inform how intensity modifiers can be represented in gloss annotations. To employ our strategies, we first annotate a subset of the benchmark PHOENIX-14T, a German Sign Language dataset, with different levels of intensification. We then use a supervised intensity tagger to extend the annotated dataset and obtain labels for the remaining portion of it. This enhanced dataset is then used to train state-of-the-art transformer models for sign language generation. We find that our efforts in intensification modeling yield better results when evaluated with automatic metrics. Human evaluation also indicates a higher preference of the videos generated using our model.",
+}</pre>
+              </details>
+            </div>
+          </div>
+        </article>
+
+      </section>
+
+      <section class="year">
+        <h3>2021</h3>
+
+        <article data-domains="discourse-factuality">
+          <a class="figure" href="images/wiki_bias.jpg" aria-label="Enlarge figure for WIKIBIAS: Detecting Multi-Span Subjective Biases in Language">
+            <img loading="lazy" src="images/wiki_bias.jpg" alt="">
+          </a>
+          <div class="citation">
+            <h4><a href="https://aclanthology.org/2021.findings-emnlp.155/">WIKIBIAS: Detecting Multi-Span Subjective Biases in Language</a></h4>
+            <p class="authors"><strong>Yang Zhong</strong>, <a href="https://jingfengyang.github.io/">Jingfeng Yang</a>, <a href="https://cs.stanford.edu/~diyiy/">Diyi Yang</a>, <a href="https://cocoxu.github.io/">Wei Xu</a></p>
+            <p class="venue"><em>Findings of EMNLP</em>, 2021</p>
+            <div class="resources">
+              <a href="https://aclanthology.org/2021.findings-emnlp.155/">paper</a>
+              <a href="https://github.com/cs329yangzhong/WIKIBIAS">code</a>
+              <details>
+                <summary>BibTeX</summary>
+                <pre>@inproceedings{zhong-etal-2021-wikibias-detecting,
+  title = "{WIKIBIAS}: Detecting Multi-Span Subjective Biases in Language",
+  author = "Zhong, Yang and Yang, Jingfeng and Xu, Wei and Yang, Diyi",
+  booktitle = "Findings of the Association for Computational Linguistics: EMNLP 2021",
+  month = nov, year = "2021",
+  address = "Punta Cana, Dominican Republic",
+  publisher = "Association for Computational Linguistics",
+  url = "https://aclanthology.org/2021.findings-emnlp.155",
+  doi = "10.18653/v1/2021.findings-emnlp.155",
+  pages = "1799--1814",
+  abstract = "Biases continue to be prevalent in modern text and media, especially subjective bias {--} a special type of bias that introduces improper attitudes or presents a statement with the presupposition of truth. To tackle the problem of detecting and further mitigating subjective bias, we introduce a manually annotated parallel corpus WIKIBIAS with more than 4,000 sentence pairs from Wikipedia edits. This corpus contains annotations towards both sentence-level bias types and token-level biased segments. We present systematic analyses of our dataset and results achieved by a set of state-of-the-art baselines in terms of three tasks: bias classification, tagging biased segments, and neutralizing biased text. We find that current models still struggle with detecting multi-span biases despite their reasonable performances, suggesting that our dataset can serve as a useful research benchmark. We also demonstrate that models trained on our dataset can generalize well to multiple domains such as news and political speeches.",
+}</pre>
+              </details>
+            </div>
+          </div>
+        </article>
+
+      </section>
+
+      <section class="year">
+        <h3>2020</h3>
+
+        <article data-domains="discourse-factuality">
+          <a class="figure" href="images/neural_crf.jpg" aria-label="Enlarge figure for Neural CRF model for sentence alignment in text simplification">
+            <img loading="lazy" src="images/neural_crf.jpg" alt="">
+          </a>
+          <div class="citation">
+            <h4><a href="https://aclanthology.org/2020.acl-main.709/">Neural CRF model for sentence alignment in text simplification</a></h4>
+            <p class="authors"><a href="https://chaojiang06.github.io/">Chao Jiang</a>, <a href="https://mounicam.github.io/">Mounica Maddela</a>, <a href="https://scholar.google.com/citations?user=rpOgHRMAAAAJ&amp;hl=en">Wuwei Lan</a>, <strong>Yang Zhong</strong>, <a href="https://cocoxu.github.io/">Wei Xu</a></p>
+            <p class="venue"><em>ACL</em>, 2020</p>
+            <div class="resources">
+              <a href="https://aclanthology.org/2020.acl-main.709/">paper</a>
+              <a href="https://github.com/chaojiang06/wiki-auto">code</a>
+              <a href="https://chaojiang06.github.io/files/ACL2020_alignment_slide_v10.pdf">slides</a>
+              <details>
+                <summary>BibTeX</summary>
+                <pre>@inproceedings{jiang-etal-2020-neural,
+  title = "Neural {CRF} Model for Sentence Alignment in Text Simplification",
+  author = "Jiang, Chao and Maddela, Mounica and Lan, Wuwei and Zhong, Yang and Xu, Wei",
+  booktitle = "Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics",
+  month = jul, year = "2020",
+  address = "Online",
+  publisher = "Association for Computational Linguistics",
+  url = "https://aclanthology.org/2020.acl-main.709",
+  doi = "10.18653/v1/2020.acl-main.709",
+  pages = "7943--7960",
+  abstract = "The success of a text simplification system heavily depends on the quality and quantity of complex-simple sentence pairs in the training corpus, which are extracted by aligning sentences between parallel articles. To evaluate and improve sentence alignment quality, we create two manually annotated sentence-aligned datasets from two commonly used text simplification corpora, Newsela and Wikipedia. We propose a novel neural CRF alignment model which not only leverages the sequential nature of sentences in parallel documents but also utilizes a neural sentence pair model to capture semantic similarity. Experiments demonstrate that our proposed approach outperforms all the previous work on monolingual sentence alignment task by more than 5 points in F1. We apply our CRF aligner to construct two new text simplification datasets, Newsela-Auto and Wiki-Auto, which are much larger and of better quality compared to the existing datasets. A Transformer-based seq2seq model trained on our datasets establishes a new state-of-the-art for text simplification in both automatic and human evaluation.",
+}</pre>
+              </details>
+            </div>
+          </div>
+        </article>
+
+        <article data-domains="discourse-factuality">
+          <a class="figure" href="images/2020_discourse.jpg" aria-label="Enlarge figure for Discourse level factors for sentence deletion in text simplification">
+            <img loading="lazy" src="images/2020_discourse.jpg" alt="">
+          </a>
+          <div class="citation">
+            <h4><a href="https://ojs.aaai.org/index.php/AAAI/article/view/6520">Discourse level factors for sentence deletion in text simplification</a></h4>
+            <p class="authors"><strong>Yang Zhong</strong>, <a href="https://chaojiang06.github.io/">Chao Jiang</a>, <a href="https://cocoxu.github.io/">Wei Xu</a>, <a href="https://jessyli.com/">Junyi Jessy Li</a></p>
+            <p class="venue"><em>AAAI (oral)</em>, 2020</p>
+            <div class="resources">
+              <a href="https://ojs.aaai.org/index.php/AAAI/article/view/6520">paper</a>
+              <a href="https://github.com/cs329yangzhong/Document-Simplification-Deletion">code</a>
+              <a href="data/aaai2020_discourse_poster.pdf">poster</a>
+              <a href="data/aaai2020_discourse_slides.pdf">slides</a>
+              <details>
+                <summary>BibTeX</summary>
+                <pre>@article{Zhong_Jiang_Xu_Li_2020,
+  title = "Discourse Level Factors for Sentence Deletion in Text Simplification",
+  volume = "34",
+  url = "https://ojs.aaai.org/index.php/AAAI/article/view/6520",
+  DOI = "10.1609/aaai.v34i05.6520",
+  abstractNote = "&lt;p&gt;This paper presents a data-driven study focusing on analyzing and predicting sentence deletion — a prevalent but understudied phenomenon in document simplification — on a large English text simplification corpus. We inspect various document and discourse factors associated with sentence deletion, using a new manually annotated sentence alignment corpus we collected. We reveal that professional editors utilize different strategies to meet readability standards of elementary and middle schools. To predict whether a sentence will be deleted during simplification to a certain level, we harness automatically aligned data to train a classification model. Evaluated on our manually annotated data, our best models reached F1 scores of 65.2 and 59.7 for this task at the levels of elementary and middle school, respectively. We find that discourse level factors contribute to the challenging task of predicting sentence deletion for simplification.&lt;/p&gt;",
+  number = "05",
+  journal = "Proceedings of the AAAI Conference on Artificial Intelligence",
+  author = "Zhong, Yang and Jiang, Chao and Xu, Wei and Li, Junyi Jessy",
+  year = "2020",
+  month = "Apr.",
+  pages = "9709-9716"
+}</pre>
+              </details>
+            </div>
+          </div>
+        </article>
+
+      </section>
+
+      <section class="year">
+        <h3>2019</h3>
+
+        <article data-domains="discourse-factuality">
+          <a class="figure" href="images/specificity.jpg" aria-label="Enlarge figure for Predicting and analyzing language specificity in social media posts">
+            <img loading="lazy" src="images/specificity.jpg" alt="">
+          </a>
+          <div class="citation">
+            <h4><a href="https://ojs.aaai.org/index.php/AAAI/article/view/4605">Predicting and analyzing language specificity in social media posts</a></h4>
+            <p class="authors"><a href="https://www.linkedin.com/in/yifan-gao-28508419a/">Yifan Gao</a>*, <strong>Yang Zhong</strong>*, <a href="https://www.preotiuc.ro/">Daniel Preoțiuc-Pietro</a>, <a href="https://jessyli.com/">Junyi Jessy Li</a> <small>* Equal first authorship</small></p>
+            <p class="venue"><em>AAAI</em>, 2019</p>
+            <div class="resources">
+              <a href="https://ojs.aaai.org/index.php/AAAI/article/view/4605">paper</a>
+              <a href="https://github.com/cs329yangzhong/specificityTwitter">code</a>
+              <a href="data/specificity_slides.pdf">slides</a>
+              <details>
+                <summary>BibTeX</summary>
+                <pre>@article{Gao_Zhong_Preoţiuc-Pietro_Li_2019,
+  title = "Predicting and Analyzing Language Specificity in Social Media Posts",
+  volume = "33",
+  url = "https://ojs.aaai.org/index.php/AAAI/article/view/4605",
+  DOI = "10.1609/aaai.v33i01.33016415",
+  abstractNote = "&lt;p&gt;In computational linguistics, specificity quantifies how much detail is engaged in text. It is an important characteristic of speaker intention and language style, and is useful in NLP applications such as summarization and argumentation mining. Yet to date, expert-annotated data for sentence-level specificity are scarce and confined to the news genre. In addition, systems that predict sentence specificity are classifiers trained to produce binary labels (general or specific).&lt;/p&gt;&lt;p&gt;We collect a dataset of over 7,000 tweets annotated with specificity on a fine-grained scale. Using this dataset, we train a supervised regression model that accurately estimates specificity in social media posts, reaching a mean absolute error of 0.3578 (for ratings on a scale of 1-5) and 0.73 Pearson correlation, significantly improving over baselines and previous sentence specificity prediction systems. We also present the first large-scale study revealing the social, temporal and mental health factors underlying language specificity on social media.&lt;/p&gt;",
+  number = "01",
+  journal = "Proceedings of the AAAI Conference on Artificial Intelligence",
+  author = "Gao, Yifan and Zhong, Yang and Preoţiuc-Pietro, Daniel and Li, Junyi Jessy",
+  year = "2019",
+  month = "Jul.",
+  pages = "6415-6422"
+}</pre>
+              </details>
+            </div>
+          </div>
+        </article>
+      </section>
+    </section>
+
+    <section id="Service">
+      <h2>Service</h2>
+      <p>I review for ACL ARR (2022-present). I have also reviewed for EMNLP (2023), ACL (2022, 2023),
+        AAAI (2020, 2021), and <em>Transactions on Information Systems</em>.</p>
+    </section>
+    <section id="Miscs">
+      <h2>Outside research</h2>
+      <p>I enjoy photography, hiking, traveling, and cooking.</p>
+    </section>
+    <section id="Contact">
+      <h2>Contact</h2>
+      <p>Yang Zhong (he/him/his) &middot; <a href="mailto:yaz118@pitt.edu">yaz118@pitt.edu</a></p>
+    </section>
   </main>
+
+  <footer>
+    <a href="#Home">Back to top &uarr;</a>
+    <span>Based on <a href="https://github.com/jonbarron/jonbarron_website">Jon Barron’s website</a></span>
+    <a href="https://mapmyvisitors.com/web/1bvf0" title="Visit tracker">
+      <img loading="lazy" width="120" src="https://mapmyvisitors.com/map.png?d=9rSlfX_o5Qdj6LaPbIVZNUw3q0Be84_0hyT5Fihv3Z4&amp;cl=ffffff" alt="Visitor map">
+    </a>
+  </footer>
+
   <script>
-    document.addEventListener("DOMContentLoaded", function () {
-      var filterButtons = document.querySelectorAll(".publication-filter-button");
-      var publicationRows = document.querySelectorAll(".publication-row");
-      var publicationBody = document.querySelector("#Publications tbody");
-      var selectedGroupHeading = document.querySelector(".publication-group-selected");
-      var allGroupHeading = document.querySelector(".publication-group-all");
-      var allGroupHeadingText = allGroupHeading.querySelector("th");
+    const filters = document.querySelector(".filters");
+    const years = document.querySelectorAll(".year");
+    filters.hidden = false;
 
-      publicationRows.forEach(function (row) {
-        if (row.getAttribute("data-featured") === "true") {
-          publicationBody.insertBefore(row, allGroupHeading);
-        }
-      });
-
-      function setPublicationDomain(domain) {
-        var hasVisibleSelected = false;
-        var hasVisibleOther = false;
-
-        publicationRows.forEach(function (row) {
-          var domains = (row.getAttribute("data-domains") || "").split(" ");
-          var isVisible = domain === "all" || domains.indexOf(domain) !== -1;
-          row.style.display = isVisible ? "grid" : "none";
-
-          if (isVisible && row.getAttribute("data-featured") === "true") {
-            hasVisibleSelected = true;
-          } else if (isVisible) {
-            hasVisibleOther = true;
-          }
-        });
-
-        filterButtons.forEach(function (button) {
-          var isActive = button.getAttribute("data-publication-domain") === domain;
-          button.classList.toggle("is-active", isActive);
-          button.setAttribute("aria-pressed", isActive ? "true" : "false");
-        });
-
-        var activeButton = document.querySelector('[data-publication-domain="' + domain + '"]');
-        selectedGroupHeading.style.display = hasVisibleSelected ? "block" : "none";
-        allGroupHeading.style.display = hasVisibleOther ? "block" : "none";
-        allGroupHeadingText.textContent = domain === "all" ? "All publications" :
-          (hasVisibleSelected ? "More " : "") + activeButton.textContent.trim() + " publications";
+    filters.addEventListener("click", event => {
+      const button = event.target.closest("button");
+      if (!button) return;
+      const filter = button.dataset.filter;
+      for (const option of filters.querySelectorAll("button")) {
+        option.setAttribute("aria-pressed", String(option === button));
       }
-
-      filterButtons.forEach(function (button) {
-        button.addEventListener("click", function () {
-          setPublicationDomain(button.getAttribute("data-publication-domain"));
-        });
-      });
-
-      setPublicationDomain("all");
+      for (const year of years) {
+        for (const paper of year.querySelectorAll("article")) {
+          paper.hidden = filter === "selected"
+            ? paper.dataset.featured !== "true"
+            : filter !== "all" && !paper.dataset.domains.split(" ").includes(filter);
+        }
+        year.hidden = !year.querySelector("article:not([hidden])");
+      }
     });
   </script>
 </body>
-
 </html>
